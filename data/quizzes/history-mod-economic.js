@@ -1065,6 +1065,22 @@ window.LUCENT_QUIZZES["hist-mod-economic"] = {
       ],
       ans: 2,
       exp: "The Sanyasi Revolt in Bengal (1780) was directed against British restrictions and the ruin of the peasantry, whereas the Paik Revolt in Orissa (1817–18) arose against British occupation and revenue policy."
+    },
+    {
+      id: 81,
+      subtopic: "Tribal Revolts",
+      q: "Which tribal uprising occurred in the Rajmahal Hills during the late 18th century (1778) against British encroachment before the later Santhal rebellion?",
+      options: ["Munda Ulgulan", "Pahariyas' Rebellion", "Rampa Rebellion", "Kuki Uprising"],
+      ans: 1,
+      exp: "The Pahariyas (martial hill people of the Rajmahal Hills) rebelled against British expansion in the late 18th century (1778) under leaders like Raja Jagannath."
+    },
+    {
+      id: 82,
+      subtopic: "Land Revenue Systems & Impact",
+      q: "Who introduced the Mahalwari land revenue system in 1822 in the North-Western Provinces, where the village or 'Mahal' was the basic unit of revenue settlement?",
+      options: ["Lord Cornwallis", "Thomas Munro", "Holt Mackenzie", "Robert Clive"],
+      ans: 2,
+      exp: "Holt Mackenzie devised the Mahalwari system in 1822 (later revised by Robert Merttins Bird), making the village community or 'Mahal' jointly responsible for land revenue."
     }
   ]
 };

@@ -1427,6 +1427,19 @@ window.LUCENT_QUIZZES["pol-parliament-courts"] = {
       ],
       ans: 1,
       exp: "Other Judges of the Supreme Court, Chief Justices of High Courts, the Comptroller and Auditor General of India, the Chief Election Commissioner, and the Attorney General of India all draw Rs. 2,50,000 per month (whereas the CJI draws Rs. 2,80,000 and other HC Judges draw Rs. 2,25,000)."
+    },
+    {
+      id: 109,
+      subtopic: "27. The Parliament of India",
+      q: "Which Article of the Indian Constitution defines a 'Money Bill', which can be introduced only in the Lok Sabha with the President's prior recommendation?",
+      options: [
+        "Article 108",
+        "Article 110",
+        "Article 112",
+        "Article 123"
+      ],
+      ans: 1,
+      exp: "Article 110 defines Money Bills; the Speaker of the Lok Sabha has final authority to certify whether a bill is a Money Bill."
     }
   ]
 };

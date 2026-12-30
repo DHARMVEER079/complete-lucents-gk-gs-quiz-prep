@@ -411,7 +411,8 @@
             Click any section to expand its chapters, or select a <strong style="color:var(--success);">Live Test</strong> to begin.
           </p>
         </div>
-        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; width:100%; max-width:560px; justify-content:flex-end;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; width:100%; max-width:680px; justify-content:flex-end;">
+          <button id="grandMixBtn" class="btn btn-primary" style="padding:7px 12px; font-size:0.78em;">⚡ Grand Mix (All Subjects)</button>
           <div style="display:inline-flex; border:1.5px solid var(--border); border-radius:10px; background:var(--card-2); padding:2px; gap:2px;">
             <button id="filterAllTopics" class="btn" style="padding:6px 10px; font-size:0.78em; border:none;">All Topics</button>
             <button id="filterLiveTopics" class="btn" style="padding:6px 10px; font-size:0.78em; border:none;">Live Topics Only</button>
@@ -442,9 +443,13 @@
 
       <div class="setup-grid">
         <div class="setup-box">
-          <label class="title">1. Select Sub-topic / Question Count</label>
+          <label class="title">1. Sub-topic &amp; Question Range (30 / 40 / 50 / Full)</label>
           <select id="setupSubtopic" style="width:100%; padding:8px 10px; border-radius:8px; border:1.5px solid var(--border); background:var(--card); color:var(--text); font-size:0.85em; margin-bottom:8px;"></select>
-          <div class="choice-stack" id="countChoices"></div>
+          <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px;" id="countChoices"></div>
+          <div id="rangeSliceBox" class="hidden" style="margin-top:8px; padding-top:8px; border-top:1px dashed var(--border);">
+            <div style="display:flex; gap:6px; margin-bottom:6px;" id="pickModeChoices"></div>
+            <select id="setupSlice" class="hidden" style="width:100%; padding:7px 9px; border-radius:8px; border:1.5px solid var(--border); background:var(--card); color:var(--text); font-size:0.82em;"></select>
+          </div>
         </div>
 
         <div class="setup-box">
@@ -687,7 +692,7 @@
       history: {},
       expandedSubjects: new Set(["indian-history"]),
       topicVisibility: "all",
-      setup: { quizKey: null, subjectName: "", subtopic: "ALL", count: "ALL", timerMode: "cgl", shuffleOptions: false },
+      setup: { quizKey: null, subjectName: "", subtopic: "ALL", count: "ALL", pickMode: "random", sliceIdx: 0, timerMode: "cgl", shuffleOptions: false },
       active: null,
       timerId: null,
       reviewFilter: "ALL"
@@ -792,6 +797,7 @@
               <span>${subj.name}</span>
             </div>
             <div style="display:flex; align-items:center; gap:6px;">
+              ${liveCount > 0 ? `<button class="btn btn-primary subj-mix-btn" data-subjid="${subj.id}" style="padding:3px 9px; font-size:0.72em; border-radius:999px;" title="Practice mixed 30/40/50 Qs from all chapters of ${subj.name}">⚡ Mix</button>` : ""}
               ${liveCount > 0 ? `<span class="badge badge-live">${liveCount} Live</span>` : `<span class="badge badge-soon">${subj.topics.length} Topics</span>`}
               <span style="font-size:0.85em; color:var(--muted);">${isOpen ? "▾" : "▸"}</span>
             </div>
@@ -813,6 +819,12 @@
         grid.appendChild(card);
       }
 
+      grid.querySelectorAll(".subj-mix-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          openSubjectMixSetup(btn.dataset.subjid);
+        });
+      });
       grid.querySelectorAll(".subject-head").forEach(head => {
         head.addEventListener("click", () => {
           const sid = head.dataset.subj;
@@ -826,11 +838,57 @@
       });
     }
 
-    function openSetup(quizKey, subjectName) {
-      const quiz = window.LUCENT_QUIZZES[quizKey];
+    function getQuizObject(quizKey) {
+      if (quizKey === "__GRAND_MIX__") {
+        const questions = [];
+        const subtopics = [];
+        for (const subj of window.LUCENT_INDEX) {
+          subtopics.push(subj.name);
+          for (const t of subj.topics) {
+            const qz = t.quizKey && window.LUCENT_QUIZZES[t.quizKey];
+            if (!qz) continue;
+            for (const q of qz.questions) {
+              questions.push({ ...q, id: `${t.quizKey}#${q.id}`, subtopic: subj.name });
+            }
+          }
+        }
+        return { title: "Grand Mix — All 12 Lucent Subjects", subject: "Complete Lucent GK", subtopics, questions };
+      }
+      if (quizKey && quizKey.startsWith("__SUBJ_MIX__:")) {
+        const sid = quizKey.slice("__SUBJ_MIX__:".length);
+        const subj = window.LUCENT_INDEX.find(s => s.id === sid);
+        if (!subj) return null;
+        const questions = [];
+        const subtopics = [];
+        for (const t of subj.topics) {
+          const qz = t.quizKey && window.LUCENT_QUIZZES[t.quizKey];
+          if (!qz) continue;
+          subtopics.push(t.title);
+          for (const q of qz.questions) {
+            questions.push({ ...q, id: `${t.quizKey}#${q.id}`, subtopic: t.title });
+          }
+        }
+        return { title: `${subj.name} — Full Subject Mixed Test`, subject: subj.name, subtopics, questions };
+      }
+      return window.LUCENT_QUIZZES[quizKey];
+    }
+
+    function openSubjectMixSetup(subjId) {
+      const subj = window.LUCENT_INDEX.find(s => s.id === subjId);
+      if (!subj) return;
+      openSetup(`__SUBJ_MIX__:${subjId}`, subj.name, true);
+    }
+
+    function openSetup(quizKey, subjectName, defaultQuick = false) {
+      const quiz = getQuizObject(quizKey);
       if (!quiz) return;
       const hist = app.history[quizKey];
-      app.setup = { quizKey, subjectName, subtopic: "ALL", count: "ALL", timerMode: "cgl", shuffleOptions: Boolean(hist && hist.attempts > 0) };
+      const defCount = defaultQuick && quiz.questions.length >= 30 ? "30" : "ALL";
+      app.setup = {
+        quizKey, subjectName, subtopic: "ALL", count: defCount,
+        pickMode: "random", sliceIdx: 0, timerMode: "cgl",
+        shuffleOptions: Boolean(hist && hist.attempts > 0)
+      };
 
       el("setupSubjectBadge").textContent = subjectName;
       el("setupTitle").textContent = quiz.title;
@@ -839,7 +897,7 @@
         ? `<span class="badge badge-info">Attempts: ${hist.attempts} &middot; Best: ${hist.bestScore}</span>`
         : `<span class="badge badge-live">${quiz.questions.length} Questions Ready</span>`;
 
-      el("setupSubtopic").innerHTML = `<option value="ALL">All Sub-topics (${quiz.questions.length} Qs)</option>` +
+      el("setupSubtopic").innerHTML = `<option value="ALL">All Sub-topics / Chapters (${quiz.questions.length} Qs)</option>` +
         quiz.subtopics.map(st => `<option value="${st}">${st} (${quiz.questions.filter(q => q.subtopic === st).length} Qs)</option>`).join("");
 
       renderSetupChoices();
@@ -847,28 +905,69 @@
     }
 
     function getSetupPool() {
-      const quiz = window.LUCENT_QUIZZES[app.setup.quizKey];
+      const quiz = getQuizObject(app.setup.quizKey);
       let pool = app.setup.subtopic === "ALL" ? quiz.questions : quiz.questions.filter(q => q.subtopic === app.setup.subtopic);
       if (app.setup.count !== "ALL") {
         const n = Number(app.setup.count);
-        if (pool.length > n) pool = shuffleArray(pool).slice(0, n);
+        if (pool.length > n) {
+          if (app.setup.pickMode === "slice") {
+            const start = app.setup.sliceIdx * n;
+            pool = pool.slice(start, start + n);
+          } else {
+            pool = shuffleArray(pool).slice(0, n);
+          }
+        }
       }
       return pool;
     }
 
     function renderSetupChoices() {
-      const quiz = window.LUCENT_QUIZZES[app.setup.quizKey];
+      const quiz = getQuizObject(app.setup.quizKey);
       const poolLen = app.setup.subtopic === "ALL" ? quiz.questions.length : quiz.questions.filter(q => q.subtopic === app.setup.subtopic).length;
-      const effectiveCount = app.setup.count === "ALL" ? poolLen : Math.min(Number(app.setup.count), poolLen);
+      const numCount = app.setup.count === "ALL" ? poolLen : Math.min(Number(app.setup.count), poolLen);
+      const effectiveCount = (app.setup.count !== "ALL" && app.setup.pickMode === "slice")
+        ? Math.min(numCount, Math.max(1, poolLen - app.setup.sliceIdx * numCount))
+        : numCount;
 
+      const presets = [15, 25, 30, 40, 50, 75, 100].filter(n => n < poolLen);
       const countOpts = [
-        { k: "ALL", label: `Full Set (${poolLen} Qs)` },
-        ...(poolLen >= 50 ? [{ k: "50", label: "50 Questions (Mixed)" }] : []),
-        ...(poolLen >= 25 ? [{ k: "25", label: "25 Questions (CGL Tier-1 Size)" }] : []),
-        ...(poolLen >= 15 && poolLen < 25 ? [{ k: "15", label: "15 Questions (Quick Drill)" }] : [])
+        ...presets.map(n => ({ k: String(n), label: `${n} Qs` })),
+        { k: "ALL", label: `Full (${poolLen} Qs)` }
       ];
-      el("countChoices").innerHTML = countOpts.map(o => `<button class="choice-pill ${app.setup.count === o.k ? "selected" : ""}" data-cnt="${o.k}"><span>${o.label}</span><span>${app.setup.count === o.k ? "✓" : ""}</span></button>`).join("");
-      el("countChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { app.setup.count = b.dataset.cnt; renderSetupChoices(); }));
+      el("countChoices").innerHTML = countOpts.map(o => `<button class="choice-pill ${app.setup.count === o.k ? "selected" : ""}" style="flex:1 1 auto; justify-content:center; padding:6px 10px;" data-cnt="${o.k}"><span>${o.label}</span></button>`).join("");
+      el("countChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+        app.setup.count = b.dataset.cnt;
+        app.setup.sliceIdx = 0;
+        renderSetupChoices();
+      }));
+
+      const showRangeTools = app.setup.count !== "ALL" && Number(app.setup.count) < poolLen;
+      el("rangeSliceBox").classList.toggle("hidden", !showRangeTools);
+      if (showRangeTools) {
+        const n = Number(app.setup.count);
+        el("pickModeChoices").innerHTML = [
+          { k: "random", label: "🎲 Random Mix" },
+          { k: "slice", label: "📋 Sequential Range" }
+        ].map(m => `<button class="choice-pill ${app.setup.pickMode === m.k ? "selected" : ""}" style="flex:1; justify-content:center; padding:6px 8px;" data-pm="${m.k}">${m.label}</button>`).join("");
+        el("pickModeChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+          app.setup.pickMode = b.dataset.pm;
+          app.setup.sliceIdx = 0;
+          renderSetupChoices();
+        }));
+
+        const showSliceSel = app.setup.pickMode === "slice";
+        el("setupSlice").classList.toggle("hidden", !showSliceSel);
+        if (showSliceSel) {
+          const slices = [];
+          for (let i = 0; i * n < poolLen; i++) {
+            const st = i * n + 1;
+            const en = Math.min(poolLen, (i + 1) * n);
+            slices.push(`<option value="${i}">Set ${i + 1}: Q${st} – Q${en} (${en - st + 1} Qs)</option>`);
+          }
+          el("setupSlice").innerHTML = slices.join("");
+          el("setupSlice").value = String(app.setup.sliceIdx);
+        }
+      }
 
       const timerOpts = [
         { k: "cgl", label: "SSC CGL / CHSL Pace (15m / 25 Qs)", sub: fmtTime(effectiveCount * 36) },
@@ -887,7 +986,7 @@
     }
 
     function beginTest() {
-      const quiz = window.LUCENT_QUIZZES[app.setup.quizKey];
+      const quiz = getQuizObject(app.setup.quizKey);
       let pool = getSetupPool();
       pool = app.setup.shuffleOptions ? pool.map(shuffleQuestionOptions) : pool.map(q => ({ ...q, options: [...q.options] }));
       const n = pool.length;
@@ -1155,11 +1254,13 @@
     el("homeBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
     el("resHomeBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
     el("backFromSetupBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
+    el("grandMixBtn").addEventListener("click", () => openSetup("__GRAND_MIX__", "Complete Lucent GK", true));
     el("topicSearch").addEventListener("input", renderHome);
     el("filterAllTopics").addEventListener("click", () => { app.topicVisibility = "all"; renderHome(); });
     el("filterLiveTopics").addEventListener("click", () => { app.topicVisibility = "live"; renderHome(); });
 
-    el("setupSubtopic").addEventListener("change", (e) => { app.setup.subtopic = e.target.value; app.setup.count = "ALL"; renderSetupChoices(); });
+    el("setupSubtopic").addEventListener("change", (e) => { app.setup.subtopic = e.target.value; app.setup.count = "ALL"; app.setup.sliceIdx = 0; renderSetupChoices(); });
+    el("setupSlice").addEventListener("change", (e) => { app.setup.sliceIdx = Number(e.target.value); renderSetupChoices(); });
     el("beginTestBtn").addEventListener("click", beginTest);
     el("resumeNowBtn").addEventListener("click", () => { const s = loadActive(); if (!s) return; app.active = s; startTimer(); renderTest(); showView("viewTest"); });
     el("discardResumeBtn").addEventListener("click", () => { app.active = null; saveActive(); renderHome(); });

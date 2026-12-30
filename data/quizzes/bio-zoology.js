@@ -2400,6 +2400,19 @@ window.LUCENT_QUIZZES["bio-zoology"] = {
       options: ["Nitrogen; 5 lakhs; Pasteur", "Oxygen; 50 lakhs; Caesar", "Carbon dioxide; 10 lakhs; Jenner", "Hydrogen; 100 lakhs; Hippocrates"],
       ans: 1,
       exp: "At the origin of life there was no free oxygen; the human body has roughly 50 lakh hairs, and the first child born after an operative procedure was Caesar."
+    },
+    {
+      id: 299,
+      subtopic: "Nutrients, Vitamins & Minerals",
+      q: "Deficiency of Vitamin D causes which bone disorders in children and adults respectively?",
+      options: [
+        "Scurvy in children; Beriberi in adults",
+        "Rickets in children; Osteomalacia in adults",
+        "Goitre in children; Pellagra in adults",
+        "Night blindness in children; Anaemia in adults"
+      ],
+      ans: 1,
+      exp: "Vitamin D (Calciferol) deficiency impairs calcium absorption, causing Rickets in children and Osteomalacia in adults."
     }
   ]
 };

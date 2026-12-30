@@ -1780,6 +1780,19 @@ window.LUCENT_QUIZZES["eco-basics"] = {
       ],
       ans: 0,
       exp: "The Spring 2025 World Bank Poverty and Equity Brief notes that self-employment has risen in India, particularly among rural workers and women, contributing to increased economic participation."
+    },
+    {
+      id: 141,
+      subtopic: "Economy, Economics & Types of Economic Systems",
+      q: "Who coined the terms 'Microeconomics' and 'Macroeconomics' in 1933?",
+      options: [
+        "Adam Smith",
+        "John Maynard Keynes",
+        "Ragnar Frisch",
+        "Alfred Marshall"
+      ],
+      ans: 2,
+      exp: "Norwegian economist Ragnar Frisch coined the terms Microeconomics and Macroeconomics in 1933 (sharing the first Nobel Prize in Economics in 1969)."
     }
   ]
 };

@@ -651,6 +651,19 @@ window.LUCENT_QUIZZES["phy-mechanics"] = {
       options: ["Barometer, thermometer, and hygrometer", "Cream separator, centrifugal drier, and rocket", "Dynamo, electric motor, and solar cell", "Hydraulic lift, hydraulic press, and hydraulic brake"],
       ans: 3,
       exp: "Hydraulic lift, hydraulic press, and hydraulic brake all work on Pascal's law of pressure transmission in enclosed fluids."
+    },
+    {
+      id: 81,
+      subtopic: "Motion & Laws of Motion",
+      q: "Which physical separation principle powers a cream separator and a washing machine's spin-dryer?",
+      options: [
+        "Pascal's Law",
+        "Centrifugation (Centrifugal force)",
+        "Archimedes' Principle",
+        "Bernoulli's Theorem"
+      ],
+      ans: 1,
+      exp: "Cream separators and washing machine spin-dryers operate on centrifugation, using outward centrifugal force to separate denser and lighter components."
     }
   ]
 };

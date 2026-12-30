@@ -1833,6 +1833,19 @@ window.LUCENT_QUIZZES["geo-india-rivers"] = {
       ],
       ans: 3,
       exp: "For maritime transport, India's waterways are divided into two categories: Internal waterways and Oceanic waterways."
+    },
+    {
+      id: 157,
+      subtopic: "Himalayan Rivers: Indus, Ganga & Brahmaputra",
+      q: "Majuli, the world's largest inhabited riverine island, is located on which river in Assam?",
+      options: [
+        "Ganga",
+        "Brahmaputra",
+        "Godavari",
+        "Mahanadi"
+      ],
+      ans: 1,
+      exp: "Majuli is a massive river island formed by the Brahmaputra River in Assam."
     }
   ]
 };

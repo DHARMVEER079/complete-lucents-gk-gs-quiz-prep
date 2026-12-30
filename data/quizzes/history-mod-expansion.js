@@ -958,6 +958,152 @@ window.LUCENT_QUIZZES["hist-mod-expansion"] = {
       ],
       ans: 3,
       exp: "British subordination or annexation of these kingdoms proceeded in the order: Bengal (1765), Hyderabad (1798), Mysore (1799), Carnatic/Arcot (1801), and Punjab (1849)."
+    },
+    {
+      id: 73,
+      subtopic: "Plassey, Buxar & Dual Government",
+      q: "Who introduced the Dual Government in Bengal in 1765, where the East India Company controlled revenue (Diwani) while the Nawab nominally held administration?",
+      options: ["Warren Hastings", "Robert Clive", "Lord Cornwallis", "Hector Munro"],
+      ans: 1,
+      exp: "Robert Clive introduced the Dual Government system in Bengal in 1765 after the Treaty of Allahabad, keeping revenue with the Company and nominal administration with the Nawab until Warren Hastings abolished it in 1772."
+    },
+    {
+      id: 74,
+      subtopic: "Plassey, Buxar & Dual Government",
+      q: "On which exact dates were the Battle of Plassey (1757) and the Battle of Buxar (1764) fought?",
+      options: [
+        "Plassey: 23rd June, 1757; Buxar: 22nd October, 1764",
+        "Plassey: 22nd January, 1760; Buxar: 12th August, 1765",
+        "Plassey: 16th August, 1757; Buxar: 23rd June, 1764",
+        "Plassey: 12th April, 1757; Buxar: 14th November, 1764"
+      ],
+      ans: 0,
+      exp: "The Battle of Plassey was fought on 23rd June, 1757, and the Battle of Buxar was fought on 22nd October, 1764."
+    },
+    {
+      id: 75,
+      subtopic: "Mysore: Haidar Ali & Tipu Sultan",
+      q: "Which European-noticed military technology did Tipu Sultan famously deploy against British forces, earning him the title 'Tiger of Mysore'?",
+      options: ["Submarines", "Iron-cased rockets (Mysorean rockets)", "Hot-air balloons", "Steam-powered warships"],
+      ans: 1,
+      exp: "Tipu Sultan and Haidar Ali pioneered the military use of iron-cased rockets against British troops in the Anglo-Mysore Wars."
+    },
+    {
+      id: 76,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Which parliamentary Act was the first major step to regulate the East India Company (1773), establishing the Supreme Court at Calcutta in 1774 with Sir Elijah Impey as first Chief Justice?",
+      options: [
+        "Pitt's India Act of 1784",
+        "Regulating Act of 1773",
+        "Charter Act of 1813",
+        "Charter Act of 1833"
+      ],
+      ans: 1,
+      exp: "The Regulating Act of 1773 made Warren Hastings the first Governor-General of Bengal and provided for the Supreme Court at Calcutta (1774) under Chief Justice Sir Elijah Impey."
+    },
+    {
+      id: 77,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Which Act introduced the six-member Board of Control in Britain (1784), named after British Prime Minister William Pitt the Younger?",
+      options: [
+        "Regulating Act of 1773",
+        "Pitt's India Act of 1784",
+        "Charter Act of 1833",
+        "Government of India Act of 1858"
+      ],
+      ans: 1,
+      exp: "Pitt's India Act of 1784 (under PM William Pitt the Younger) established a dual system of control with the Board of Control overseeing political affairs."
+    },
+    {
+      id: 78,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Which Charter Act ended the Company's Indian trade monopoly except for tea and trade with China, and allocated ₹1 lakh annually for education?",
+      options: [
+        "Charter Act of 1793",
+        "Charter Act of 1813",
+        "Charter Act of 1833",
+        "Charter Act of 1853"
+      ],
+      ans: 1,
+      exp: "The Charter Act of 1813 ended the East India Company's commercial monopoly in India except for tea and China trade, and sanctioned ₹1 lakh per year for promoting education."
+    },
+    {
+      id: 79,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Which Charter Act completely ended the Company's monopoly over tea and China trade and made Lord William Bentinck the first Governor-General of India?",
+      options: [
+        "Charter Act of 1813",
+        "Charter Act of 1833",
+        "Charter Act of 1853",
+        "Pitt's India Act of 1784"
+      ],
+      ans: 1,
+      exp: "The Charter Act of 1833 ended all commercial monopolies of the Company (including tea and China trade) and elevated the Governor-General of Bengal to Governor-General of India (Lord William Bentinck)."
+    },
+    {
+      id: 80,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Which Charter Act separated the legislative and executive functions of the Governor-General's Council and introduced open competition for Indian Civil Services?",
+      options: [
+        "Charter Act of 1813",
+        "Charter Act of 1833",
+        "Charter Act of 1853",
+        "Regulating Act of 1773"
+      ],
+      ans: 2,
+      exp: "The Charter Act of 1853 separated legislative and executive functions of the Council and opened civil services recruitment to competitive examination."
+    },
+    {
+      id: 81,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Who founded the Calcutta Madrasa (1780–81) for Islamic law/literature, and who founded the Sanskrit College at Banaras (1791)?",
+      options: [
+        "Lord Cornwallis; Raja Ram Mohan Roy",
+        "Warren Hastings (Calcutta Madrasa); Jonathan Duncan (Sanskrit College, Banaras)",
+        "Lord Wellesley; Sir William Jones",
+        "Lord William Bentinck; Thomas Macaulay"
+      ],
+      ans: 1,
+      exp: "Warren Hastings established the Calcutta Madrasa in 1780–81, and British Resident Jonathan Duncan established the Sanskrit College at Banaras in 1791."
+    },
+    {
+      id: 82,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Under Warren Hastings' judicial reforms of 1772 in Bengal, which apex courts were established at Calcutta for civil and criminal appeals respectively?",
+      options: [
+        "Supreme Court and High Court",
+        "Sadr Diwani Adalat (civil) and Sadr Nizamat / Faujdari Adalat (criminal)",
+        "Mayor's Court and Federal Court",
+        "Privy Council and Sessions Court"
+      ],
+      ans: 1,
+      exp: "In 1772, Warren Hastings reorganized Bengal's judiciary by creating district Diwani and Faujdari Adalats, with appeals going to Sadr Diwani Adalat (civil) and Sadr Nizamat Adalat (criminal) at Calcutta."
+    },
+    {
+      id: 83,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Who was the first Governor-General to face impeachment in Britain (1788–1795, led by Edmund Burke), partly linked to the trial of Maharaja Nand Kumar?",
+      options: [
+        "Robert Clive",
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Wellesley"
+      ],
+      ans: 1,
+      exp: "After resigning in 1785, Warren Hastings faced a famous impeachment trial in Parliament led by Edmund Burke (involving charges such as the Maharaja Nand Kumar episode, Chait Singh, and Begums of Awadh), though he was eventually acquitted."
+    },
+    {
+      id: 84,
+      subtopic: "Regional Kingdoms: Founders & Annexation",
+      q: "Which battles of 1817–1818 broke Peshwa Baji Rao II's power during the Third Anglo-Maratha War, ending the Peshwaship in 1818?",
+      options: [
+        "Battles of Assaye and Argaon",
+        "Battles of Khadki (Kirkee) and Koregaon (and Ashti)",
+        "Battles of Wadgaon and Panipat",
+        "Battles of Buxar and Plassey"
+      ],
+      ans: 1,
+      exp: "During the Third Anglo-Maratha War (1817–18), British victories at Khadki, Koregaon, and Ashti ended Peshwa Baji Rao II's power in 1818."
     }
   ]
 };

@@ -950,6 +950,45 @@ window.LUCENT_QUIZZES["hist-mod-socio"] = {
       options: ["Shri Narayan Guru", "Dr. Palpu", "Kumaran Asan", "V.R. Shinde"],
       ans: 3,
       exp: "The S.N.D.P. Movement (1902–03) was founded by Shri Narayan Guru, Dr. Palpu, and Kumaran Asan; V.R. Shinde founded The Depressed Class Mission Society in Bombay in 1906."
+    },
+    {
+      id: 96,
+      subtopic: "Western India & Social Service Organisations",
+      q: "Who founded the Paramahansa Mandali in Maharashtra (1849) along with Durgaram Mehtaji and his associates to oppose caste rules and promote social reform?",
+      options: [
+        "Jyotiba Phule",
+        "Dadoba Pandurang",
+        "Mahadev Govind Ranade",
+        "Keshav Chandra Sen"
+      ],
+      ans: 1,
+      exp: "Paramahansa Mandali was founded in 1849 in Maharashtra by Dadoba Pandurang, Durgaram Mehtaji, and their associates as a secret socio-religious reform society."
+    },
+    {
+      id: 97,
+      subtopic: "Brahmo Samaj & Bengal Reformers",
+      q: "Who founded the Young Bengal Movement in the late 1820s, centred intellectually at Hindu College, Calcutta (established in 1817)?",
+      options: [
+        "Raja Ram Mohan Roy",
+        "Henry Louis Vivian Derozio",
+        "Ishwar Chandra Vidyasagar",
+        "Debendranath Tagore"
+      ],
+      ans: 1,
+      exp: "Anglo-Indian teacher Henry Louis Vivian Derozio led the Young Bengal Movement among students of Hindu College, Calcutta (est. 1817)."
+    },
+    {
+      id: 98,
+      subtopic: "Brahmo Samaj & Bengal Reformers",
+      q: "Who presented the famous 'Minute on Indian Education' in February 1835 (under Governor-General Lord William Bentinck) promoting English as the medium of higher education?",
+      options: [
+        "Charles Wood",
+        "Thomas Babington Macaulay",
+        "Jonathan Duncan",
+        "William Jones"
+      ],
+      ans: 1,
+      exp: "Thomas Babington Macaulay presented his Minute on Indian Education in 1835 during Lord William Bentinck's tenure, shifting government support toward Western education in English."
     }
   ]
 };

@@ -962,6 +962,19 @@ window.LUCENT_QUIZZES["pol-schedules-preamble"] = {
       ],
       ans: 3,
       exp: "The five-judge bench (CJI D.Y. Chandrachud, Justices S.K. Kaul, Sanjeev Khanna, B.R. Gavai, and Surya Kant) was presided over by the 50th CJI D.Y. Chandrachud, while Justice S.K. Kaul recommended setting up a Truth and Reconciliation Commission in J&K."
+    },
+    {
+      id: 73,
+      subtopic: "Schedules of the Constitution",
+      q: "Which Schedule of the Indian Constitution contains provisions relating to disqualification of legislators on grounds of defection (Anti-Defection Law, added by the 52nd Amendment Act, 1985)?",
+      options: [
+        "8th Schedule",
+        "9th Schedule",
+        "10th Schedule",
+        "11th Schedule"
+      ],
+      ans: 2,
+      exp: "The 10th Schedule (Anti-Defection Law) was added to the Constitution by the 52nd Constitutional Amendment Act, 1985."
     }
   ]
 };

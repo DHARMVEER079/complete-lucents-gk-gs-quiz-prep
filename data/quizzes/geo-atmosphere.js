@@ -881,6 +881,19 @@ window.LUCENT_QUIZZES["geo-atmosphere"] = {
       ],
       ans: 0,
       exp: "Cyclonic or Frontal Rainfall occurs due to ascending moist air and adiabatic cooling when two extensive air masses of different properties converge—such as westerlies and polar winds in temperate regions."
+    },
+    {
+      id: 77,
+      subtopic: "Periodic, Monsoon & Local Winds",
+      q: "What is 'El Niño' in global climatology, which frequently weakens India's South-West Monsoon?",
+      options: [
+        "A cold ocean current off Japan",
+        "A periodic warm ocean current appearing along the Peru/Ecuador coast in the eastern Pacific",
+        "A polar jet stream over Europe",
+        "A local hot wind in North India"
+      ],
+      ans: 1,
+      exp: "El Niño is the periodic warming of eastern tropical Pacific Ocean waters off South America (Peru), disrupting global pressure systems and often weakening the Indian South-West Monsoon."
     }
   ]
 };

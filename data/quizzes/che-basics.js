@@ -1469,6 +1469,19 @@ window.LUCENT_QUIZZES["che-basics"] = {
       ],
       ans: 2,
       exp: "Francium (Fr) is a liquid radioactive element, Boron (B) is the element with the highest tensile stress, and Carbon has the maximum tendency for catenation."
+    },
+    {
+      id: 112,
+      subtopic: "Periodic Properties & Key Element Facts",
+      q: "Which metal is present at the centre of Hemoglobin in human blood, and which metal is present at the centre of Chlorophyll in plants?",
+      options: [
+        "Hemoglobin: Magnesium (Mg); Chlorophyll: Iron (Fe)",
+        "Hemoglobin: Iron (Fe); Chlorophyll: Magnesium (Mg)",
+        "Hemoglobin: Cobalt (Co); Chlorophyll: Zinc (Zn)",
+        "Hemoglobin: Calcium (Ca); Chlorophyll: Copper (Cu)"
+      ],
+      ans: 1,
+      exp: "Iron (Fe) is the central metal in blood's oxygen-carrying pigment hemoglobin, whereas Magnesium (Mg) is the central metal atom in chlorophyll."
     }
   ]
 };

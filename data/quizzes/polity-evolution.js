@@ -935,6 +935,19 @@ window.LUCENT_QUIZZES["pol-evolution"] = {
       ],
       ans: 1,
       exp: "On 5th August 2019, the President under Article 370(3) declared that all clauses of Article 370 ceased to be operative except that all provisions of the Constitution of India, as amended from time to time, without any modifications or exceptions, shall apply to Jammu and Kashmir."
+    },
+    {
+      id: 83,
+      subtopic: "Constituent Assembly & Committees",
+      q: "Who first put forward the idea of a Constituent Assembly for India in 1934?",
+      options: [
+        "Jawaharlal Nehru",
+        "M. N. Roy",
+        "Dr. B. R. Ambedkar",
+        "Mahatma Gandhi"
+      ],
+      ans: 1,
+      exp: "Pioneer of the communist movement in India, M. N. Roy, first proposed the idea of a Constituent Assembly for India in 1934, which was later officially demanded by the INC in 1935."
     }
   ]
 };
