@@ -26,4 +26,4 @@
 * **SSC CGL / CHSL Timers:** `15 min / 25 Qs` (`36s/Q`), Rapid Speed Drill (`24s/Q`), or Untimed Practice.
 * **Dual Scoring (`+2.0 / -0.5 / 0`):** Shows both **Total Score (Overall Basis)** and **Attempted-Only Score (Excluding Skipped)** after Submit.
 * **Exam Reality-Check Diagnostics:** Negative Marking Penalty Diagnosis, Direct vs. Marked-for-Review Accuracy, Speed vs. `36s/Q` Target + Readiness Verdict, and Sub-topic Breakdown Table.
-* **Reattempt Option Shuffle & `localStorage` Persistence:** Mid-test progress, zoom (`A−` / `A+`), theme, and best scores survive refreshes; reattempts shuffle A/B/C/D options automatically.
+* **Reattempt Auto-Shuffle (Questions + Options) & `localStorage` Persistence:** Mid-test progress, zoom (`A−` / `A+`), theme, and best scores survive refreshes; reattempts automatically shuffle **both question order and A/B/C/D options**.

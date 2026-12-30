@@ -454,27 +454,39 @@
         <div id="homeGuideBody" class="guide-grid">
           <div class="guide-item">
             <h4>⚡ Grand Mix &amp; Subject Mix</h4>
-            <p>Use <strong>⚡ Grand Mix</strong> at top for all 12 subjects mixed together, or click <strong>⚡ Mix</strong> on any subject card (or inside Test Setup) to practice mixed questions across every chapter of that subject.</p>
+            <p>Use <strong>⚡ Grand Mix</strong> at top for all 12 subjects (`7,473` Qs) mixed together, or click <strong>⚡ Mix</strong> on any subject card (or inside Setup) to test across every chapter of that subject.</p>
           </div>
           <div class="guide-item">
-            <h4>🎯 Question Ranges &amp; Custom Q#</h4>
-            <p>Pick <strong>15 / 25 / 30 / 40 / 50 / Full</strong>, choose <strong>Random Mix</strong> vs. <strong>Sequential Sets (Q1–Q30...)</strong>, or pick <strong>🎯 Custom</strong> to set any random mix count or exact <strong>From Q# – To Q#</strong> range.</p>
+            <h4>🎯 Ranges, Sets &amp; Custom Q#</h4>
+            <p>Pick <strong>15 / 25 / 30 / 40 / 50 / Full</strong>, switch between <strong>🎲 Random Mix</strong> and <strong>📋 Sequential Sets (Set 1, Set 2...)</strong>, or choose <strong>🎯 Custom</strong> for any random mix count or exact <strong>From Q# – To Q#</strong> range.</p>
+          </div>
+          <div class="guide-item">
+            <h4>🔀 Reattempt Auto-Shuffle</h4>
+            <p>When reattempting a quiz (marked with <code>Best %</code>), <strong>both the Question Order AND A/B/C/D Option Order shuffle automatically</strong> on each attempt so you recall concepts, not positions.</p>
           </div>
           <div class="guide-item">
             <h4>⏱ Exam Timers (SSC Pace)</h4>
-            <p><strong>SSC CGL / CHSL Pace</strong> allocates <code>36 sec/Q</code> (15 min per 25 Qs). Switch to <strong>Rapid Speed Drill</strong> (<code>24 sec/Q</code>) or <strong>No Timer</strong> for untimed revision.</p>
+            <p><strong>SSC CGL / CHSL Pace</strong> sets <code>36 sec/Q</code> (15 min / 25 Qs). Switch to <strong>Rapid Speed Drill</strong> (<code>24 sec/Q</code>) or <strong>No Timer (∞)</strong> for untimed practice.</p>
+          </div>
+          <div class="guide-item">
+            <h4>📝 Clear, Mark Review &amp; Palette</h4>
+            <p>Use <strong>✕ Clear Selection</strong> to drop doubtful choices and avoid <code>-0.5</code> loss, <strong>⚑ Mark Review</strong> to flag tough Qs, and jump anywhere via the <strong>Question Navigator</strong> (<code>📋 Palette</code> on mobile).</p>
           </div>
           <div class="guide-item">
             <h4>📊 Dual Scoring (+2.0 / -0.5)</h4>
-            <p>Results appear after Submit with both <strong>Total Score (Overall Basis)</strong> and <strong>Attempted-Only Score (Excluding Skipped)</strong> to measure accuracy separately from coverage.</p>
+            <p>Answers stay hidden until Submit. View both <strong>Total Score (Overall Basis)</strong> and <strong>Attempted-Only Score (Excluding Skipped)</strong> side-by-side.</p>
           </div>
           <div class="guide-item">
             <h4>🩺 4 Reality-Check Diagnostics</h4>
-            <p>See exact <strong>Negative-Marking Penalty Loss</strong>, <strong>Direct vs. Marked-for-Review Accuracy</strong>, <strong>Speed Verdict vs. 36s/Q</strong>, and a <strong>Sub-topic Breakdown Table</strong> showing weak spots.</p>
+            <p>Check <strong>Negative Penalty Drag</strong>, <strong>Direct vs. Marked-for-Review Accuracy</strong>, <strong>Speed vs. 36s/Q Verdict</strong>, and a <strong>Sub-topic Breakdown Table</strong> highlighting weak sub-topics.</p>
           </div>
           <div class="guide-item">
-            <h4>👁 5 Themes, Zoom &amp; Reattempts</h4>
-            <p>Pick <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong> (outdoor glare-ready), or <strong>Night Dark</strong>, zoom with <strong>A− / A+</strong>, resume anytime, and auto-shuffle A/B/C/D options on reattempts.</p>
+            <h4>🔎 Filterable Review &amp; Resume</h4>
+            <p>After Submit, filter solutions by <strong>All / Wrong / Skipped / Correct</strong>. Mid-test progress auto-saves in <code>localStorage</code> with a <strong>Resume Test</strong> banner if you refresh or go back.</p>
+          </div>
+          <div class="guide-item">
+            <h4>👁 5 Themes, Search &amp; Zoom</h4>
+            <p>Switch among <strong>Classic Vibrant, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom (<code>80%–140%</code> with <strong>A− / A+</strong>), search any chapter, and expand only one section at a time.</p>
           </div>
         </div>
       </section>
@@ -508,7 +520,7 @@
       </div>
 
       <div id="shuffleNotice" class="hidden" style="margin-top:12px; padding:10px 12px; border-radius:10px; background:var(--warn-bg); border:1px solid rgba(217,119,6,0.35); font-size:0.84em;">
-        <strong>Reattempt Mode Active:</strong> Because you have already solved this chapter, answer options (A/B/C/D) will be <strong>shuffled automatically</strong> to test true recall!
+        <strong>Reattempt Mode Active:</strong> Because you have already solved this quiz, <strong>both Question Order AND Answer Options (A/B/C/D)</strong> will shuffle automatically on each reattempt to test true recall!
       </div>
 
       <div class="setup-grid">
@@ -529,7 +541,7 @@
         </div>
 
         <div class="setup-box">
-          <label class="title">3. Option Order</label>
+          <label class="title">3. Question &amp; Option Order</label>
           <div class="choice-stack" id="shuffleChoices"></div>
         </div>
       </div>
@@ -957,11 +969,13 @@
       const defCount = defaultQuick && quiz.questions.length >= 30 ? "30" : "ALL";
       const isSpecialMix = quizKey === "__GRAND_MIX__" || quizKey.startsWith("__SUBJ_MIX__:");
       const subjObj = window.LUCENT_INDEX.find(s => s.name === subjectName);
+      const hasPrevAttempt = Boolean(hist && hist.attempts > 0);
       app.setup = {
         quizKey, subjectName, subtopic: "ALL", count: defCount,
         pickMode: "random", sliceIdx: 0, timerMode: "cgl",
-        shuffleOptions: Boolean(hist && hist.attempts > 0),
-        fullShuffleQs: isSpecialMix,
+        shuffleQuestions: Boolean(isSpecialMix || hasPrevAttempt),
+        shuffleOptions: hasPrevAttempt,
+        fullShuffleQs: Boolean(isSpecialMix || hasPrevAttempt),
         customMode: "count",
         customCount: Math.min(30, quiz.questions.length),
         customFrom: 1,
@@ -1073,6 +1087,7 @@
         ].map(m => `<button class="choice-pill ${app.setup.fullShuffleQs === m.k ? "selected" : ""}" style="flex:1; justify-content:center; padding:6px 8px;" data-fullmix="${m.k}">${m.label}</button>`).join("");
         pickBox.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
           app.setup.fullShuffleQs = b.dataset.fullmix === "true";
+          app.setup.shuffleQuestions = app.setup.fullShuffleQs;
           renderSetupChoices();
         }));
         sliceEl.classList.add("hidden");
@@ -1143,24 +1158,38 @@
       el("timerChoices").innerHTML = timerOpts.map(o => `<button class="choice-pill ${app.setup.timerMode === o.k ? "selected" : ""}" data-tm="${o.k}"><span>${o.label}</span><strong>${o.sub}</strong></button>`).join("");
       el("timerChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { app.setup.timerMode = b.dataset.tm; renderSetupChoices(); }));
 
-      const shufOpts = [
-        { k: true, label: "Shuffle Option Order (Recommended for Reattempts)" },
-        { k: false, label: "Standard Option Order" }
+      const shufQOpts = [
+        { k: true, label: "🔀 Shuffle Question Order (Auto on Reattempt)" },
+        { k: false, label: "📋 Book / Sequential Question Order" }
       ];
-      el("shuffleChoices").innerHTML = shufOpts.map(o => `<button class="choice-pill ${app.setup.shuffleOptions === o.k ? "selected" : ""}" data-sh="${o.k}"><span>${o.label}</span><span>${app.setup.shuffleOptions === o.k ? "✓" : ""}</span></button>`).join("");
-      el("shuffleChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { app.setup.shuffleOptions = b.dataset.sh === "true"; renderSetupChoices(); }));
+      const shufOpts = [
+        { k: true, label: "🔀 Shuffle A/B/C/D Options (Auto on Reattempt)" },
+        { k: false, label: "📋 Standard Option Order" }
+      ];
+      el("shuffleChoices").innerHTML =
+        shufQOpts.map(o => `<button class="choice-pill ${app.setup.shuffleQuestions === o.k ? "selected" : ""}" data-shq="${o.k}"><span>${o.label}</span><span>${app.setup.shuffleQuestions === o.k ? "✓" : ""}</span></button>`).join("") +
+        `<div style="border-top:1px dashed var(--border); margin:4px 0;"></div>` +
+        shufOpts.map(o => `<button class="choice-pill ${app.setup.shuffleOptions === o.k ? "selected" : ""}" data-sh="${o.k}"><span>${o.label}</span><span>${app.setup.shuffleOptions === o.k ? "✓" : ""}</span></button>`).join("");
+      el("shuffleChoices").querySelectorAll("button[data-shq]").forEach(b => b.addEventListener("click", () => {
+        const val = b.dataset.shq === "true";
+        app.setup.shuffleQuestions = val;
+        app.setup.fullShuffleQs = val;
+        renderSetupChoices();
+      }));
+      el("shuffleChoices").querySelectorAll("button[data-sh]").forEach(b => b.addEventListener("click", () => { app.setup.shuffleOptions = b.dataset.sh === "true"; renderSetupChoices(); }));
     }
 
     function beginTest() {
       const quiz = getQuizObject(app.setup.quizKey);
       let pool = getSetupPool();
+      if (app.setup.shuffleQuestions) pool = shuffleArray(pool);
       pool = app.setup.shuffleOptions ? pool.map(shuffleQuestionOptions) : pool.map(q => ({ ...q, options: [...q.options] }));
       const n = pool.length;
       const timeLeft = app.setup.timerMode === "cgl" ? n * 36 : app.setup.timerMode === "fast" ? n * 24 : 0;
       app.active = {
         quizKey: app.setup.quizKey, title: quiz.title, subjectName: app.setup.subjectName,
         questions: pool, answers: {}, marked: {}, idx: 0, timerMode: app.setup.timerMode,
-        timeLeft, elapsed: 0, shuffleOptions: app.setup.shuffleOptions
+        timeLeft, elapsed: 0, shuffleOptions: app.setup.shuffleOptions, shuffleQuestions: app.setup.shuffleQuestions
       };
       saveActive();
       startTimer();
@@ -1194,7 +1223,7 @@
       const picked = a.answers[q.id], isMarked = Boolean(a.marked[q.id]);
 
       el("arenaTitle").textContent = `${a.subjectName} — ${a.title}`;
-      el("arenaSubInfo").textContent = `${qs.length} MCQs · +2 / -0.5` + (a.shuffleOptions ? " · Options Shuffled" : "");
+      el("arenaSubInfo").textContent = `${qs.length} MCQs · +2 / -0.5` + (a.shuffleQuestions ? " · Qs Shuffled" : "") + (a.shuffleOptions ? " · Options Shuffled" : "");
       const ansCount = Object.keys(a.answers).length;
       el("testAnsVal").textContent = ansCount;
       el("testRevVal").textContent = Object.keys(a.marked).filter(k => a.marked[k]).length;
