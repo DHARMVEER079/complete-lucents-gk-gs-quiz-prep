@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#4f46e5" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
   <title>Complete Lucent's GK-GS Quiz Prep (+2 / -0.5)</title>
   <style>
     :root {
@@ -407,6 +408,7 @@
       </div>
       <div class="topbar-controls">
         <button id="homeBtn" class="top-btn hidden">🏠 All Sections</button>
+        <button id="installAppBtn" class="top-btn" title="Install App & Offline Guide">📲 Install App</button>
         <button id="howToUseBtn" class="top-btn" title="How to Use & Features Guide">❓ Guide</button>
         <div class="zoom-group" title="Adjust screen zoom">
           <button id="zoomOutBtn" aria-label="Zoom Out">A−</button>
@@ -506,8 +508,16 @@
             <p>After Submit, filter solutions by <strong>All / Wrong / Skipped / Correct</strong>. Mid-test progress auto-saves in <code>localStorage</code> with a <strong>Resume Test</strong> banner if you refresh or go back.</p>
           </div>
           <div class="guide-item">
-            <h4>👁 5 Themes, Back Nav, Zoom &amp; Offline PWA</h4>
-            <p>Switch among <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom <code>80%–140%</code> (<strong>A− / A+</strong>), use Browser/Mobile <strong>Back</strong> inside the app, and study offline anytime via instant lazy loading + Service Worker cache.</p>
+            <h4>👁 5 Themes, Back Nav &amp; Zoom</h4>
+            <p>Switch among <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom <code>80%–140%</code> (<strong>A− / A+</strong>), search any chapter, and press Browser/Mobile <strong>Back</strong> to step back cleanly inside the app.</p>
+          </div>
+          <div class="guide-item">
+            <h4>📲 Install App (Mobile, Tablet &amp; Desktop)</h4>
+            <p><strong>Android (Chrome/Edge):</strong> Tap <strong>📲 Install App</strong> above (or browser <code>⋮</code> &rarr; <em>Install app</em>). <strong>iPhone / iPad (Safari):</strong> Tap Share <code>⬆</code> &rarr; <em>Add to Home Screen</em>. <strong>Laptop / Desktop:</strong> Click <strong>📲 Install App</strong> or the <code>⊕</code> install icon in the address bar.</p>
+          </div>
+          <div class="guide-item">
+            <h4>📶 Use 100% Offline Mode Anywhere</h4>
+            <p>Visit the link once with internet—all <strong>76 chapters (7,496 MCQs)</strong> cache automatically in the background so you can practice with <strong>zero internet</strong> on flights, trains, or mobile offline. Or open downloaded <code>index.html</code> locally anytime.</p>
           </div>
         </div>
       </section>
@@ -1603,6 +1613,38 @@
     renderHome();
     applyViewDOM("viewHome");
     pushNavState("viewHome", {}, true);
+    let deferredInstallPrompt = null;
+    const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    if (isStandalone) {
+      el("installAppBtn").classList.add("hidden");
+    }
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      el("installAppBtn").classList.remove("hidden");
+      el("installAppBtn").style.background = "rgba(16, 185, 129, 0.32)";
+      el("installAppBtn").style.borderColor = "rgba(255, 255, 255, 0.7)";
+    });
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      el("installAppBtn").classList.add("hidden");
+    });
+    el("installAppBtn").addEventListener("click", async () => {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        try { await deferredInstallPrompt.userChoice; } catch {}
+        deferredInstallPrompt = null;
+        return;
+      }
+      openGuideModal();
+      const cards = el("guideModalGrid").querySelectorAll(".guide-item");
+      const target = cards[cards.length - 2];
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+        target.style.borderColor = "var(--success)";
+      }
+    });
+
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     }

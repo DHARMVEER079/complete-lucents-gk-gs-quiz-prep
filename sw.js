@@ -1,11 +1,13 @@
 // Offline PWA Service Worker for Complete Lucent's GK-GS Quiz Prep
-const CACHE_NAME = "lucent-gk-pwa-v1";
+const CACHE_NAME = "lucent-gk-pwa-v2";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./data/lucent-index.js",
   "./manifest.json",
-  "./icon.svg"
+  "./icon.svg",
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 const QUIZ_ASSETS = [
   "./data/quizzes/art-architecture.js",
