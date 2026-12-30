@@ -1,0 +1,18 @@
+{
+  "name": "Complete Lucent's GK-GS Quiz Prep",
+  "short_name": "Lucent GK Prep",
+  "description": "100% frontend SSC/RRB MCQ practice hub covering all 76 chapters of Lucent's General Knowledge.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

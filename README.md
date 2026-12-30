@@ -27,3 +27,5 @@
 * **Dual Scoring (`+2.0 / -0.5 / 0`):** Shows both **Total Score (Overall Basis)** and **Attempted-Only Score (Excluding Skipped)** after Submit.
 * **Exam Reality-Check Diagnostics:** Negative Marking Penalty Diagnosis, Direct vs. Marked-for-Review Accuracy, Speed vs. `36s/Q` Target + Readiness Verdict, and Sub-topic Breakdown Table.
 * **Reattempt Auto-Shuffle (Questions + Options) & `localStorage` Persistence:** Mid-test progress, zoom (`A−` / `A+`), theme, and best scores survive refreshes; reattempts automatically shuffle **both question order and A/B/C/D options**.
+* **Fast Lazy Loading + Offline PWA (`sw.js` & `manifest.json`):** Loads only metadata on startup (`0` chapter files upfront), fetches chapters/mixes dynamically on demand (`file://` and HTTPS compatible), and caches all 81 assets in the background on GitHub Pages so you can install and practice **100% offline** after the first visit.
+* **Depth-Aware Back Navigation & Responsive Design:** Browser/mobile Back steps back cleanly inside the app (`Guide -> Results -> Setup -> Home`), verified from `320px` to `1440px`.

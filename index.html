@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
   <title>Complete Lucent's GK-GS Quiz Prep (+2 / -0.5)</title>
   <style>
     :root {
@@ -420,6 +423,8 @@
       </div>
     </header>
 
+    <div id="loadStatusBanner" class="card hidden" style="margin-bottom: 12px; border-color: var(--info); background: var(--info-bg); padding: 10px 14px; font-size: 0.86em; font-weight: 700; color: var(--info);"></div>
+
     <!-- VIEW 1: LUCENT INDEX TREE -->
     <section id="viewHome">
       <div id="resumeBanner" class="card hidden" style="margin-bottom: 14px; border-color: var(--primary); background: rgba(79,70,229,0.08);">
@@ -501,8 +506,8 @@
             <p>After Submit, filter solutions by <strong>All / Wrong / Skipped / Correct</strong>. Mid-test progress auto-saves in <code>localStorage</code> with a <strong>Resume Test</strong> banner if you refresh or go back.</p>
           </div>
           <div class="guide-item">
-            <h4>👁 5 Themes, Back Nav &amp; Zoom</h4>
-            <p>Switch among <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom <code>80%–140%</code> (<strong>A− / A+</strong>), search any chapter, and use browser/mobile <strong>Back</strong> to step back one screen inside the app.</p>
+            <h4>👁 5 Themes, Back Nav, Zoom &amp; Offline PWA</h4>
+            <p>Switch among <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom <code>80%–140%</code> (<strong>A− / A+</strong>), use Browser/Mobile <strong>Back</strong> inside the app, and study offline anytime via instant lazy loading + Service Worker cache.</p>
           </div>
         </div>
       </section>
@@ -700,86 +705,59 @@
     </section>
   </div>
 
-  <!-- Lucent Index & Live Quiz Modules -->
+  <!-- Lucent Index (76 Quiz Modules load lazily on demand & cache via sw.js) -->
   <script src="data/lucent-index.js"></script>
-  <script src="data/quizzes/art-architecture.js"></script>
-  <script src="data/quizzes/art-festivals.js"></script>
-  <script src="data/quizzes/art-painting.js"></script>
-  <script src="data/quizzes/art-sculpture.js"></script>
-  <script src="data/quizzes/bio-basics-cell.js"></script>
-  <script src="data/quizzes/bio-botany.js"></script>
-  <script src="data/quizzes/bio-zoology.js"></script>
-  <script src="data/quizzes/che-basics.js"></script>
-  <script src="data/quizzes/che-bonding-acid.js"></script>
-  <script src="data/quizzes/che-metals.js"></script>
-  <script src="data/quizzes/che-thermo-carbon.js"></script>
-  <script src="data/quizzes/computer-full.js"></script>
-  <script src="data/quizzes/eco-agri-ni.js"></script>
-  <script src="data/quizzes/eco-banking-tax.js"></script>
-  <script src="data/quizzes/eco-basics.js"></script>
-  <script src="data/quizzes/eco-misc.js"></script>
-  <script src="data/quizzes/eco-reforms-fin.js"></script>
-  <script src="data/quizzes/env-biodiversity.js"></script>
-  <script src="data/quizzes/env-climate.js"></script>
-  <script src="data/quizzes/env-ecology.js"></script>
-  <script src="data/quizzes/env-misc.js"></script>
-  <script src="data/quizzes/env-spheres.js"></script>
-  <script src="data/quizzes/geo-atmosphere.js"></script>
-  <script src="data/quizzes/geo-earth-time.js"></script>
-  <script src="data/quizzes/geo-india-agri-min.js"></script>
-  <script src="data/quizzes/geo-india-parks.js"></script>
-  <script src="data/quizzes/geo-india-physio.js"></script>
-  <script src="data/quizzes/geo-india-rivers.js"></script>
-  <script src="data/quizzes/geo-lithosphere.js"></script>
-  <script src="data/quizzes/geo-oceans.js"></script>
-  <script src="data/quizzes/geo-universe.js"></script>
-  <script src="data/quizzes/geo-world-facts.js"></script>
-  <script src="data/quizzes/history-anc-gupta.js"></script>
-  <script src="data/quizzes/history-anc-ivc.js"></script>
-  <script src="data/quizzes/history-anc-mahajanapada.js"></script>
-  <script src="data/quizzes/history-anc-maurya.js"></script>
-  <script src="data/quizzes/history-anc-post-gupta.js"></script>
-  <script src="data/quizzes/history-anc-post-maurya.js"></script>
-  <script src="data/quizzes/history-anc-prehistoric.js"></script>
-  <script src="data/quizzes/history-anc-religious.js"></script>
-  <script src="data/quizzes/history-anc-sangam.js"></script>
-  <script src="data/quizzes/history-anc-sources.js"></script>
-  <script src="data/quizzes/history-anc-vedic.js"></script>
-  <script src="data/quizzes/history-intro.js"></script>
-  <script src="data/quizzes/history-med-bhakti-sufi.js"></script>
-  <script src="data/quizzes/history-med-early.js"></script>
-  <script src="data/quizzes/history-med-europeans.js"></script>
-  <script src="data/quizzes/history-med-maratha.js"></script>
-  <script src="data/quizzes/history-med-mughal.js"></script>
-  <script src="data/quizzes/history-med-sultanate.js"></script>
-  <script src="data/quizzes/history-misc.js"></script>
-  <script src="data/quizzes/history-mod-economic.js"></script>
-  <script src="data/quizzes/history-mod-expansion.js"></script>
-  <script src="data/quizzes/history-mod-freedom.js"></script>
-  <script src="data/quizzes/history-mod-socio.js"></script>
-  <script src="data/quizzes/misc-awards-books.js"></script>
-  <script src="data/quizzes/misc-defence-parks.js"></script>
-  <script src="data/quizzes/misc-firsts-superlatives.js"></script>
-  <script src="data/quizzes/misc-sports.js"></script>
-  <script src="data/quizzes/misc-un-orgs.js"></script>
-  <script src="data/quizzes/phy-elec-mag.js"></script>
-  <script src="data/quizzes/phy-instruments-si.js"></script>
-  <script src="data/quizzes/phy-mechanics.js"></script>
-  <script src="data/quizzes/phy-properties.js"></script>
-  <script src="data/quizzes/phy-waves-heat-light.js"></script>
-  <script src="data/quizzes/polity-amendment-union.js"></script>
-  <script src="data/quizzes/polity-evolution.js"></script>
-  <script src="data/quizzes/polity-local-bodies.js"></script>
-  <script src="data/quizzes/polity-misc.js"></script>
-  <script src="data/quizzes/polity-parliament-courts.js"></script>
-  <script src="data/quizzes/polity-rights-duties.js"></script>
-  <script src="data/quizzes/polity-schedules-preamble.js"></script>
-  <script src="data/quizzes/world-history-ancient.js"></script>
-  <script src="data/quizzes/world-history-medieval.js"></script>
-  <script src="data/quizzes/world-history-misc.js"></script>
-  <script src="data/quizzes/world-history-modern.js"></script>
 
   <script>
+    window.LUCENT_QUIZZES = window.LUCENT_QUIZZES || {};
+    const quizLoadPromises = new Map();
+    const quizMetaMap = new Map();
+    for (const s of window.LUCENT_INDEX) {
+      for (const t of s.topics) {
+        if (t.quizKey) quizMetaMap.set(t.quizKey, t);
+      }
+    }
+
+    function loadQuizFile(quizKey) {
+      if (window.LUCENT_QUIZZES[quizKey]) return Promise.resolve(window.LUCENT_QUIZZES[quizKey]);
+      if (quizLoadPromises.has(quizKey)) return quizLoadPromises.get(quizKey);
+      const topic = quizMetaMap.get(quizKey);
+      if (!topic || !topic.file) return Promise.reject(new Error("Quiz metadata missing for " + quizKey));
+      const p = new Promise((resolve, reject) => {
+        const sc = document.createElement("script");
+        sc.src = topic.file;
+        sc.async = true;
+        sc.onload = () => {
+          if (window.LUCENT_QUIZZES[quizKey]) resolve(window.LUCENT_QUIZZES[quizKey]);
+          else reject(new Error("Quiz module did not register: " + quizKey));
+        };
+        sc.onerror = () => {
+          quizLoadPromises.delete(quizKey);
+          reject(new Error("Failed to load " + topic.file));
+        };
+        document.body.appendChild(sc);
+      });
+      quizLoadPromises.set(quizKey, p);
+      return p;
+    }
+
+    async function ensureQuizReady(quizKey) {
+      if (quizKey === "__GRAND_MIX__") {
+        const keys = Array.from(quizMetaMap.values()).filter(t => t.file).map(t => t.quizKey);
+        await Promise.all(keys.map(loadQuizFile));
+        return true;
+      }
+      if (quizKey && quizKey.startsWith("__SUBJ_MIX__:")) {
+        const sid = quizKey.slice("__SUBJ_MIX__:".length);
+        const subj = window.LUCENT_INDEX.find(s => s.id === sid);
+        if (!subj) return false;
+        const keys = subj.topics.filter(t => t.quizKey && t.file).map(t => t.quizKey);
+        await Promise.all(keys.map(loadQuizFile));
+        return true;
+      }
+      await loadQuizFile(quizKey);
+      return true;
+    }
     const STORAGE_ACTIVE = "lucent_gs_active_v1";
     const STORAGE_HISTORY = "lucent_gs_history_v1";
     const STORAGE_PREFS = "lucent_gs_prefs_v1";
@@ -934,7 +912,7 @@
         renderHome();
         applyViewDOM("viewHome");
       } else if (st.view === "viewSetup") {
-        if (st.quizKey && getQuizObject(st.quizKey)) {
+        if (st.quizKey && (quizMetaMap.has(st.quizKey) || st.quizKey === "__GRAND_MIX__" || st.quizKey.startsWith("__SUBJ_MIX__:"))) {
           openSetup(st.quizKey, st.subjectName || "", Boolean(st.defaultQuick), { fromPop: true });
         } else {
           renderHome();
@@ -990,12 +968,12 @@
         const subjMatches = subj.name.toLowerCase().includes(query);
         let topics = query && !subjMatches ? subj.topics.filter(t => t.title.toLowerCase().includes(query)) : subj.topics;
         if (onlyLive) {
-          topics = topics.filter(t => t.quizKey && window.LUCENT_QUIZZES[t.quizKey]);
+          topics = topics.filter(t => t.quizKey && t.file && t.count > 0);
           if (topics.length === 0) continue;
         }
         if (query && !subjMatches && topics.length === 0) continue;
 
-        const liveCount = subj.topics.filter(t => t.quizKey && window.LUCENT_QUIZZES[t.quizKey]).length;
+        const liveCount = subj.topics.filter(t => t.quizKey && t.file && t.count > 0).length;
         const isOpen = (query || onlyLive) ? true : app.expandedSubjects.has(subj.id);
 
         const card = document.createElement("div");
@@ -1013,13 +991,13 @@
             </div>
           </div>
           <div class="topic-list ${isOpen ? "" : "collapsed"}">
-            ${topics.map((t, idx) => {
-              const quiz = t.quizKey && window.LUCENT_QUIZZES[t.quizKey];
-              if (quiz) {
+            ${topics.map((t) => {
+              const isLive = Boolean(t.quizKey && t.file && t.count > 0);
+              if (isLive) {
                 const hist = app.history[t.quizKey];
                 const histBadge = hist
                   ? `<span class="badge badge-info">Best ${hist.bestPct}%</span>`
-                  : `<span class="badge badge-live">${quiz.questions.length} MCQs</span>`;
+                  : `<span class="badge badge-live">${t.count} MCQs</span>`;
                 return `<div class="topic-item live" data-quiz="${t.quizKey}" data-subjname="${subj.name}"><span style="font-weight:700;">${t.title}</span>${histBadge}</div>`;
               }
               return `<div class="topic-item"><span style="color:var(--muted);">${t.title}</span><span class="badge badge-soon">Soon</span></div>`;
@@ -1089,7 +1067,26 @@
       openSetup(`__SUBJ_MIX__:${subjId}`, subj.name, true);
     }
 
-    function openSetup(quizKey, subjectName, defaultQuick = false, navOpts = {}) {
+    async function openSetup(quizKey, subjectName, defaultQuick = false, navOpts = {}) {
+      const banner = el("loadStatusBanner");
+      banner.classList.remove("hidden");
+      banner.textContent = quizKey === "__GRAND_MIX__"
+        ? "Loading all 76 Lucent chapters (7,496 MCQs)..."
+        : quizKey.startsWith("__SUBJ_MIX__:")
+        ? `Loading all chapters for ${subjectName}...`
+        : `Loading ${subjectName} quiz...`;
+      try {
+        await ensureQuizReady(quizKey);
+      } catch (err) {
+        banner.style.borderColor = "var(--danger)";
+        banner.style.color = "var(--danger)";
+        banner.textContent = "Unable to load this quiz right now (check connection if visiting online for the first time).";
+        return;
+      }
+      banner.classList.add("hidden");
+      banner.style.borderColor = "var(--info)";
+      banner.style.color = "var(--info)";
+
       const quiz = getQuizObject(quizKey);
       if (!quiz) return;
       const hist = app.history[quizKey];
@@ -1114,7 +1111,7 @@
       if (!isSpecialMix && subjObj) {
         switchBtn.classList.remove("hidden");
         switchBtn.textContent = `⚡ Switch to ${subjObj.name} Mix`;
-        switchBtn.onclick = () => openSetup(`__SUBJ_MIX__:${subjObj.id}`, subjObj.name, true);
+        switchBtn.onclick = () => openSetup(`__SUBJ_MIX__:${subjObj.id}`, subjObj.name, true, { forcePush: true });
       } else {
         switchBtn.classList.add("hidden");
       }
@@ -1606,6 +1603,9 @@
     renderHome();
     applyViewDOM("viewHome");
     pushNavState("viewHome", {}, true);
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
   </script>
 </body>
 </html>
