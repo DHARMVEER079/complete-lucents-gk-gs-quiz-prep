@@ -1857,6 +1857,19 @@ window.LUCENT_QUIZZES["che-thermo-carbon"] = {
       ],
       ans: 1,
       exp: "Along with 95% methane, the remaining 5% of CNG consists of ethane, propane, and butane plus small amounts of N₂, CO₂, H₂S, and water vapour."
+    },
+    {
+      id: 143,
+      subtopic: "Carbon & Hydrocarbons",
+      q: "Which simplest alkane (CH4), found in swamps and paddy fields and forming the main component of biogas/CNG, is commonly called 'Marsh Gas'?",
+      options: [
+        "Ethane",
+        "Methane",
+        "Propane",
+        "Acetylene"
+      ],
+      ans: 1,
+      exp: "Methane (CH4) is known as 'marsh gas' because it is released by anaerobic bacterial decomposition in marshes and wetlands; it is also a primary cause of explosions in coal mines ('firedamp')."
     }
   ]
 };

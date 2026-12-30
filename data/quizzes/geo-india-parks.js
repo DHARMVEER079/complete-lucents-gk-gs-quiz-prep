@@ -1202,6 +1202,32 @@ window.LUCENT_QUIZZES["geo-india-parks"] = {
       ],
       ans: 2,
       exp: "Lake Eyre (9,300 sq. km) is in Australia, Lake Baikal (31,722 sq. km) is in Russia, and Lake Rudolph (6,405 sq. km) is in Kenya."
+    },
+    {
+      id: 91,
+      subtopic: "National Parks & Wildlife Sanctuaries",
+      q: "In which Indian state is Silent Valley National Park (famous for Nilgiri Tahr and lion-tailed macaques in the Western Ghats) located?",
+      options: [
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala",
+        "Uttarakhand"
+      ],
+      ans: 2,
+      exp: "Silent Valley National Park is situated in the Nilgiri hills of Palakkad district, Kerala."
+    },
+    {
+      id: 92,
+      subtopic: "Borders, Coastline, Waterfalls & Lakes of India",
+      q: "Which international boundary lines demarcate India from China (Arunachal Pradesh sector) and India from Pakistan/Bangladesh (1947 Partition), respectively?",
+      options: [
+        "Durand Line and Maginot Line",
+        "McMahon Line and Radcliffe Line",
+        "Radcliffe Line and Durand Line",
+        "MacDonald Line and 38th Parallel"
+      ],
+      ans: 1,
+      exp: "The McMahon Line (1914) separates India and China in the eastern sector, while the Radcliffe Line (drawn by Sir Cyril Radcliffe in 1947) demarcated India and Pakistan."
     }
   ]
 };

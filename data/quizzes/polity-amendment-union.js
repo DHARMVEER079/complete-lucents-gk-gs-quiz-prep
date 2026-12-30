@@ -1488,6 +1488,19 @@ window.LUCENT_QUIZZES["pol-amendment-union"] = {
       ],
       ans: 3,
       exp: "Shri V. Narahari Rao (1948 to 1954) was the first Indian Comptroller and Auditor General soon after independence. The CAG audits expenditure from the Consolidated Funds, Contingency Funds, and Public Accounts of the Union and States."
+    },
+    {
+      id: 113,
+      subtopic: "Emergency Provisions",
+      q: "Under which Article can the President proclaim a Financial Emergency in India (which has never been declared so far)?",
+      options: [
+        "Article 352",
+        "Article 356",
+        "Article 360",
+        "Article 368"
+      ],
+      ans: 2,
+      exp: "Article 360 empowers the President to proclaim a Financial Emergency if India's financial stability or credit is threatened; it has never been imposed since independence."
     }
   ]
 };

@@ -2413,6 +2413,19 @@ window.LUCENT_QUIZZES["bio-zoology"] = {
       ],
       ans: 1,
       exp: "Vitamin D (Calciferol) deficiency impairs calcium absorption, causing Rickets in children and Osteomalacia in adults."
+    },
+    {
+      id: 300,
+      subtopic: "Nervous, Skeletal, Endocrine & Respiratory Systems",
+      q: "Which is the longest cell in the human body (while the ovum is the largest human cell and the RBC is among the smallest)?",
+      options: [
+        "Hepatocyte (Liver cell)",
+        "Nerve cell (Neuron)",
+        "Cardiac muscle cell",
+        "Osteocyte (Bone cell)"
+      ],
+      ans: 1,
+      exp: "The nerve cell (neuron) is the longest cell in the human body, often reaching up to ~1 metre in length with its axon."
     }
   ]
 };

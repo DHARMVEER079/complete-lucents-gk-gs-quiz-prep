@@ -1304,6 +1304,32 @@ window.LUCENT_QUIZZES["hist-anc-religious"] = {
       ],
       ans: 3,
       exp: "Nagasena lived in the 2nd Century BC; his dialogue with Indo-Greek king Menander is recorded in the Milindapanho."
+    },
+    {
+      id: 104,
+      subtopic: "Jainism: Tirthankaras & Mahavira",
+      q: "Who was the first Tirthankara and founder of Jainism (whose emblem was the Bull)?",
+      options: [
+        "Parshvanatha",
+        "Rishabhanatha",
+        "Neminatha",
+        "Vardhamana Mahavira"
+      ],
+      ans: 1,
+      exp: "Rishabhanatha (Adinatha) was the 1st Tirthankara of Jainism, while Parshvanatha was the 23rd and Mahavira was the 24th and last Tirthankara."
+    },
+    {
+      id: 105,
+      subtopic: "Jainism: Tirthankaras & Mahavira",
+      q: "Who was the 24th and last Tirthankara of Jainism (whose emblem was the Lion)?",
+      options: [
+        "Vardhamana Mahavira",
+        "Rishabhanatha",
+        "Ajitanatha",
+        "Parshvanatha"
+      ],
+      ans: 0,
+      exp: "Vardhamana Mahavira (born 540 BC at Kundagrama near Vaishali) was the 24th and last Tirthankara of Jainism."
     }
   ]
 };

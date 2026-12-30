@@ -2780,6 +2780,162 @@ window.LUCENT_QUIZZES["hist-mod-freedom"] = {
       ],
       ans: 0,
       exp: "Issued by Viceroy Lord Wavell in 1945, the Wavell Plan proposed reconstituting the Executive Council so as to give balanced representation to all major communities, including equal representation to Muslims and Hindus."
+    },
+    {
+      id: 211,
+      subtopic: "19.I Revolt of 1857: Causes, Centres & Leaders",
+      q: "Where and when did the main outbreak of the Revolt of 1857 begin?",
+      options: [
+        "Barrackpore, 29 March 1857",
+        "Meerut, 10 May 1857",
+        "Delhi, 11 May 1857",
+        "Kanpur, 4 June 1857"
+      ],
+      ans: 1,
+      exp: "While Mangal Pandey's protest took place at Barrackpore on 29 March 1857, the organized sepoy mutiny began at Meerut on 10 May 1857 and marched to Delhi."
+    },
+    {
+      id: 212,
+      subtopic: "19.I Revolt of 1857: Causes, Centres & Leaders",
+      q: "Who led the Revolt of 1857 in Bihar (Jagdishpur / Arrah) at the age of 80?",
+      options: [
+        "Nana Saheb",
+        "Tantia Tope",
+        "Babu Kunwar Singh",
+        "Maulvi Ahmadullah"
+      ],
+      ans: 2,
+      exp: "Zamindar Babu Kunwar Singh of Jagdishpur (Arrah) was the principal leader of the Revolt of 1857 in Bihar."
+    },
+    {
+      id: 213,
+      subtopic: "19.I Revolt of 1857: Nature, Impact & Books",
+      q: "Who became the first Viceroy of India under the Government of India Act, 1858 following Queen Victoria's Proclamation?",
+      options: [
+        "Lord Dalhousie",
+        "Lord Canning",
+        "Lord Elgin",
+        "Lord Lawrence"
+      ],
+      ans: 1,
+      exp: "Lord Canning, the last Governor-General under the East India Company (1856–58), became the first Viceroy of India under the Crown in 1858."
+    },
+    {
+      id: 214,
+      subtopic: "19.III Extremist Phase, Swadeshi & Home Rule (1905–1917)",
+      q: "Who described Bal Gangadhar Tilak as the 'Father of Indian Unrest' in the book 'Indian Unrest'?",
+      options: [
+        "Lord Curzon",
+        "Valentine Chirol",
+        "W.W. Hunter",
+        "A.O. Hume"
+      ],
+      ans: 1,
+      exp: "British journalist Valentine Chirol termed Bal Gangadhar Tilak the 'Father of Indian Unrest', leading Tilak to file a defamation suit in London."
+    },
+    {
+      id: 215,
+      subtopic: "19.II Moderate Phase & INC Foundation (1885–1905)",
+      q: "At which session of the Indian National Congress was India's National Anthem 'Jana Gana Mana' first sung in December 1911?",
+      options: [
+        "Bombay Session, 1885",
+        "Calcutta Session, 1896",
+        "Calcutta Session, 1911",
+        "Lucknow Session, 1916"
+      ],
+      ans: 2,
+      exp: "'Jana Gana Mana', composed by Rabindranath Tagore, was first sung at the Calcutta Session of the INC on 27 December 1911 (presided over by Bishan Narayan Dar)."
+    },
+    {
+      id: 216,
+      subtopic: "19.III Revolutionary Organisations & Events",
+      q: "Who founded the Ghadar Party in 1913 at San Francisco (USA) with Sohan Singh Bhakna as its first president?",
+      options: [
+        "Lala Hardayal",
+        "Rash Behari Bose",
+        "Shyamji Krishna Varma",
+        "Sachindra Nath Sanyal"
+      ],
+      ans: 0,
+      exp: "Lala Hardayal founded the Pacific Coast Hindustan Association (Ghadar Party) in 1913 in San Francisco, with Sohan Singh Bhakna as President."
+    },
+    {
+      id: 217,
+      subtopic: "19.III Revolutionary Organisations & Events",
+      q: "Who originally coined the slogan 'Inquilab Zindabad' (1921), which was later popularized nationwide by Bhagat Singh and B.K. Dutt?",
+      options: [
+        "Chandra Shekhar Azad",
+        "Maulana Hasrat Mohani",
+        "Ram Prasad Bismil",
+        "Ashfaqulla Khan"
+      ],
+      ans: 1,
+      exp: "The slogan 'Inquilab Zindabad' was coined by Urdu poet and freedom fighter Maulana Hasrat Mohani in 1921 and raised in the Central Legislative Assembly by Bhagat Singh and Batukeshwar Dutt in 1929."
+    },
+    {
+      id: 218,
+      subtopic: "19.IV Gandhian Era: Early Satyagrahas & Facts on Gandhi",
+      q: "Which of Mahatma Gandhi's early satyagrahas in India (1918) involved a successful hunger strike in support of textile workers' demand for a 35% wage hike?",
+      options: [
+        "Champaran Satyagraha",
+        "Kheda Satyagraha",
+        "Ahmedabad Mill Strike",
+        "Bardoli Satyagraha"
+      ],
+      ans: 2,
+      exp: "In March 1918, Mahatma Gandhi led the Ahmedabad Mill Strike—his first hunger strike in India—securing a 35% wage increase for cotton mill workers."
+    },
+    {
+      id: 219,
+      subtopic: "19.IV Simon Commission, Civil Disobedience & 1935 Act",
+      q: "Which Indian leader attended all three Round Table Conferences (1930, 1931, and 1932) held in London?",
+      options: [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Dr. B.R. Ambedkar",
+        "Vallabhbhai Patel"
+      ],
+      ans: 2,
+      exp: "Dr. B.R. Ambedkar (along with Tej Bahadur Sapru) attended all three Round Table Conferences; Mahatma Gandhi attended only the Second Round Table Conference (1931)."
+    },
+    {
+      id: 220,
+      subtopic: "19.IV Simon Commission, Civil Disobedience & 1935 Act",
+      q: "Who is popularly known as 'Frontier Gandhi' and founded the 'Khudai Khidmatgar' (Red Shirt) movement in the North-West Frontier Province?",
+      options: [
+        "Maulana Abul Kalam Azad",
+        "Khan Abdul Ghaffar Khan",
+        "Hakim Ajmal Khan",
+        "Syed Ahmad Khan"
+      ],
+      ans: 1,
+      exp: "Khan Abdul Ghaffar Khan founded the non-violent Khudai Khidmatgar ('Servants of God' / Red Shirt) movement in 1929 and became the first non-Indian to receive the Bharat Ratna (1987)."
+    },
+    {
+      id: 221,
+      subtopic: "19.IV WWII, Quit India, INA & Path to Independence (1939–1947)",
+      q: "Which political party did Subhas Chandra Bose establish in May 1939 after resigning as President of the Indian National Congress?",
+      options: [
+        "Swaraj Party",
+        "All India Forward Bloc",
+        "Hindustan Socialist Republican Association",
+        "Indian Independence League"
+      ],
+      ans: 1,
+      exp: "After resigning from the INC Presidency following the Tripuri Session (1939), Subhas Chandra Bose founded the All India Forward Bloc on 3 May 1939."
+    },
+    {
+      id: 222,
+      subtopic: "19.IV WWII, Quit India, INA & Path to Independence (1939–1947)",
+      q: "Who served as the first Governor-General of Independent India (1947–48) and who became the first (and last) Indian Governor-General of Independent India?",
+      options: [
+        "Lord Mountbatten; Dr. Rajendra Prasad",
+        "Lord Wavell; C. Rajagopalachari",
+        "Lord Mountbatten; C. Rajagopalachari",
+        "Lord Linlithgow; Jawaharlal Nehru"
+      ],
+      ans: 2,
+      exp: "Lord Mountbatten was the last Viceroy and first Governor-General of Independent India (1947–48); C. Rajagopalachari succeeded him in June 1948 as the first and only Indian Governor-General."
     }
   ]
 };

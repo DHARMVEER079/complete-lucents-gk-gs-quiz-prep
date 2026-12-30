@@ -538,6 +538,14 @@ window.LUCENT_QUIZZES["phy-instruments-si"] = {
       options: ["0°", "-32°", "-273°", "-40°"],
       ans: 3,
       exp: "-40° Fahrenheit is equal to -40° Centigrade, the unique point where both temperature scales coincide."
+    },
+    {
+      id: 65,
+      subtopic: "SI Units of Physical Quantities",
+      q: "What is the SI unit of Electric Current (measured by an ammeter connected in series)?",
+      options: ["Volt", "Ohm", "Ampere", "Coulomb"],
+      ans: 2,
+      exp: "Ampere (A) is the SI base unit of electric current; Volt measures potential difference, Ohm measures resistance, and Coulomb measures electric charge."
     }
   ]
 };

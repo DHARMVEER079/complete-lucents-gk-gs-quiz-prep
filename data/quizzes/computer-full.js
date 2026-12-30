@@ -1379,6 +1379,45 @@ window.LUCENT_QUIZZES["comp-full"] = {
       ],
       ans: 0,
       exp: "The Banker algorithm (also referred to as the detection algorithm) for resource allocation and deadlock avoidance was developed by Edsger W. Dijkstra."
+    },
+    {
+      id: 106,
+      subtopic: "History, Generations & Types of Computers",
+      q: "Who is universally known as the 'Father of Computer' for conceiving the Difference Engine and programmable Analytical Engine?",
+      options: [
+        "Alan Turing",
+        "Charles Babbage",
+        "John von Neumann",
+        "Blaise Pascal"
+      ],
+      ans: 1,
+      exp: "English mathematician Charles Babbage designed the Difference Engine and Analytical Engine in the 19th century, with Ada Lovelace writing the first algorithm for it."
+    },
+    {
+      id: 107,
+      subtopic: "Keyboard Shortcuts & MS Office / Tools",
+      q: "In Windows/MS Office, which keyboard shortcuts are used for Copy, Paste, Undo, and Permanent Deletion (bypassing the Recycle Bin) respectively?",
+      options: [
+        "Ctrl+X, Ctrl+C, Ctrl+Y, Backspace",
+        "Ctrl+C, Ctrl+V, Ctrl+Z, Shift+Delete",
+        "Ctrl+P, Ctrl+V, Ctrl+U, Alt+Delete",
+        "Ctrl+C, Ctrl+P, Ctrl+Z, Ctrl+Delete"
+      ],
+      ans: 1,
+      exp: "Ctrl+C copies, Ctrl+X cuts, Ctrl+V pastes, Ctrl+Z undoes, Ctrl+Y redoes, and Shift+Delete deletes a file permanently without sending it to the Recycle Bin."
+    },
+    {
+      id: 108,
+      subtopic: "Glossary & Computer Abbreviations",
+      q: "In internet and web terminology, what do the acronyms HTTP and URL stand for respectively?",
+      options: [
+        "High Text Transmission Protocol; Universal Routing Link",
+        "HyperText Transfer Protocol; Uniform Resource Locator",
+        "Hyperlink Text Transfer Process; Unified Resource Language",
+        "Hybrid Terminal Transport Protocol; Universal Resource Locator"
+      ],
+      ans: 1,
+      exp: "HTTP stands for HyperText Transfer Protocol (application-layer web protocol, port 80) and URL stands for Uniform Resource Locator (web address)."
     }
   ]
 };

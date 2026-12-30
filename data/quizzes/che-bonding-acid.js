@@ -1109,6 +1109,32 @@ window.LUCENT_QUIZZES["che-bonding-acid"] = {
       ],
       ans: 3,
       exp: "Alum is potassium aluminium sulphate, used in the purification of water, in the dyeing industry, and as an antiseptic after shaving."
+    },
+    {
+      id: 85,
+      subtopic: "Acids, Bases & Salts",
+      q: "Who introduced the pH scale in 1909, and what is the pH value of pure neutral water at 25°C?",
+      options: [
+        "Svante Arrhenius; pH 5.6",
+        "S.P.L. Sørensen; pH 7.0",
+        "Robert Boyle; pH 7.4",
+        "J.N. Brønsted; pH 1.0"
+      ],
+      ans: 1,
+      exp: "Danish chemist S.P.L. Sørensen introduced the pH scale (0 to 14) in 1909; pure water at 25°C is neutral with pH 7.0 (values below 7 are acidic and above 7 are basic)."
+    },
+    {
+      id: 86,
+      subtopic: "Acids, Bases & Salts",
+      q: "Which organic acid is injected by ant and bee stings, causing pain and irritation (neutralised by applying baking soda)?",
+      options: [
+        "Acetic acid (Ethanoic acid)",
+        "Formic acid (Methanoic acid)",
+        "Citric acid",
+        "Tartaric acid"
+      ],
+      ans: 1,
+      exp: "Ant and bee stings inject formic acid (methanoic acid, HCOOH); rubbing mild base like baking soda (NaHCO3) neutralises the acid and relieves pain."
     }
   ]
 };

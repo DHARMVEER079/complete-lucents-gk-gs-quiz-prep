@@ -1055,6 +1055,19 @@ window.LUCENT_QUIZZES["phy-waves-heat-light"] = {
       ],
       "ans": 0,
       "exp": "A Galilean telescope has a convex objective and a concave eyepiece, producing an erect final image. The optical telescope was invented by Hans Lippershey, though Galileo Galilei first used it systematically to study the night sky."
+    },
+    {
+      "id": 81,
+      "subtopic": "12. Sound Wave",
+      "q": "What type of waves are sound waves in air, and through which medium can they NOT travel?",
+      "options": [
+        "Transverse electromagnetic waves; cannot travel through water",
+        "Longitudinal mechanical waves; cannot travel through vacuum",
+        "Longitudinal electromagnetic waves; cannot travel through steel",
+        "Transverse mechanical waves; cannot travel through air"
+      ],
+      "ans": 1,
+      "exp": "Sound waves are longitudinal mechanical waves that require a material medium (solid, liquid, or gas) to propagate and cannot travel through vacuum."
     }
   ]
 };

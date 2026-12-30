@@ -953,6 +953,32 @@ window.LUCENT_QUIZZES["eco-agri-ni"] = {
       ],
       ans: 0,
       exp: "Described as neo-Gandhian because it brings modern technology and amenities to rural areas while reconciling employment and GDP growth, PURA was allocated ₹248 crore in the 11th Plan (2007-12) for implementation in compact rural areas under PPP mode."
+    },
+    {
+      id: 74,
+      subtopic: "Five-Year Plans, Annual Plans & Types of Planning",
+      q: "Following the failure of the Third Five-Year Plan (1961–66) due to wars and severe droughts, which period is known as the 'Plan Holiday' when three Annual Plans were implemented?",
+      options: [
+        "1966–1969",
+        "1978–1980",
+        "1990–1992",
+        "1956–1959"
+      ],
+      ans: 0,
+      exp: "Three Annual Plans were implemented during 1966–1969 (known as the 'Plan Holiday') before launching the Fourth Five-Year Plan in 1969."
+    },
+    {
+      id: 75,
+      subtopic: "Five-Year Plans, Annual Plans & Types of Planning",
+      q: "Which Five-Year Plan (1974–79) had 'Garibi Hatao' (Removal of Poverty) and attainment of self-reliance as its twin primary objectives?",
+      options: [
+        "Third Five-Year Plan",
+        "Fourth Five-Year Plan",
+        "Fifth Five-Year Plan",
+        "Sixth Five-Year Plan"
+      ],
+      ans: 2,
+      exp: "The Fifth Five-Year Plan (1974–79), prepared on the D.P. Dhar model, focused on poverty eradication ('Garibi Hatao') and self-reliance, and was terminated one year early in 1978."
     }
   ]
 };

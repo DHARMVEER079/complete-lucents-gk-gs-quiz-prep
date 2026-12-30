@@ -1260,6 +1260,19 @@ window.LUCENT_QUIZZES["eco-banking-tax"] = {
       ],
       ans: 1,
       exp: "India's imports are classified into Bulk imports (POL and non-POL items like fertilizers, iron & steel) and Non-bulk imports (capital goods, pearls, precious/semiprecious stones). In global textile trends (2024), Man-Made Fibre (MMF) accounted for 77% of global fibre consumption compared to 22% for cotton."
+    },
+    {
+      id: 97,
+      subtopic: "Money, Banking & Monetary Policy",
+      q: "On which date were 14 major commercial banks in India (with deposits exceeding Rs. 50 crore) nationalised under Prime Minister Indira Gandhi?",
+      options: [
+        "1 January 1949",
+        "1 July 1955",
+        "19 July 1969",
+        "15 April 1980"
+      ],
+      ans: 2,
+      exp: "On 19 July 1969 (during the Fourth Five-Year Plan), 14 major commercial banks were nationalised; a second phase nationalised 6 more banks on 15 April 1980."
     }
   ]
 };

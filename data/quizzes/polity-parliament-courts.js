@@ -1440,6 +1440,19 @@ window.LUCENT_QUIZZES["pol-parliament-courts"] = {
       ],
       ans: 1,
       exp: "Article 110 defines Money Bills; the Speaker of the Lok Sabha has final authority to certify whether a bill is a Money Bill."
+    },
+    {
+      id: 110,
+      subtopic: "27. The Parliament of India",
+      q: "For how many days at maximum can the Rajya Sabha delay a Money Bill after receiving it from the Lok Sabha?",
+      options: [
+        "7 days",
+        "14 days",
+        "30 days",
+        "60 days"
+      ],
+      ans: 1,
+      exp: "The Rajya Sabha cannot amend or reject a Money Bill; it must return the bill within 14 days with or without recommendations, failing which the bill is deemed passed by both Houses."
     }
   ]
 };

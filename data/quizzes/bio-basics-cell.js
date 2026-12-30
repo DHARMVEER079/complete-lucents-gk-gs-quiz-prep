@@ -1365,6 +1365,58 @@ window.LUCENT_QUIZZES["bio-basics-cell"] = {
       ],
       "ans": 2,
       "exp": "The standard taxonomic hierarchy descends from Kingdom → Phylum → Class → Order → Family → Genus → Species. Numerical taxonomy evaluates all observable characteristics and is readily performed using computers."
+    },
+    {
+      "id": 105,
+      "subtopic": "Cell Structure & Organelles",
+      "q": "Which single-membrane cell organelle containing hydrolytic enzymes is known as the 'Suicide Bag of the Cell'?",
+      "options": [
+        "Ribosome",
+        "Lysosome",
+        "Golgi body",
+        "Centrosome"
+      ],
+      "ans": 1,
+      "exp": "Lysosomes (discovered by Christian de Duve) contain powerful digestive/hydrolytic enzymes and can digest damaged cells by bursting, earning the name 'suicide bags'."
+    },
+    {
+      "id": 106,
+      "subtopic": "Cell Structure & Organelles",
+      "q": "What is the primary structural polysaccharide making up the rigid cell wall of plant cells?",
+      "options": [
+        "Chitin",
+        "Peptidoglycan",
+        "Cellulose",
+        "Glycogen"
+      ],
+      "ans": 2,
+      "exp": "Plant cell walls are composed primarily of cellulose (whereas fungal cell walls are made of chitin and bacterial cell walls of peptidoglycan)."
+    },
+    {
+      "id": 107,
+      "subtopic": "Introduction & Biological Terms",
+      "q": "Who is universally regarded as the 'Father of Biology' and 'Father of Zoology', while Theophrastus is called the 'Father of Botany'?",
+      "options": [
+        "Carl Linnaeus",
+        "Aristotle",
+        "Charles Darwin",
+        "Gregor Mendel"
+      ],
+      "ans": 1,
+      "exp": "Ancient Greek philosopher Aristotle is recognized as the Father of Biology and Zoology (author of Historia Animalium), while Theophrastus is the Father of Botany."
+    },
+    {
+      "id": 108,
+      "subtopic": "Introduction & Biological Terms",
+      "q": "Match the biological branches: what are the scientific studies of Fungi, Algae, and Birds called respectively?",
+      "options": [
+        "Phycology, Mycology, Entomology",
+        "Mycology, Phycology, Ornithology",
+        "Cytology, Histology, Ichthyology",
+        "Bryology, Hematology, Herpetology"
+      ],
+      "ans": 1,
+      "exp": "Mycology is the study of fungi, Phycology (Algology) is the study of algae, and Ornithology is the study of birds (while Entomology studies insects)."
     }
   ]
 };

@@ -1063,6 +1063,19 @@ window.LUCENT_QUIZZES["eco-misc"] = {
       ],
       ans: 3,
       exp: "Historically, black pepper formed the economic foundation of triangular commerce between India, China, and England. Nepali is one of the languages in which the denomination is printed on the reverse of contemporary Indian currency notes."
+    },
+    {
+      id: 81,
+      subtopic: "Economic Thinkers, Curves, Committees & Institutions",
+      q: "With which area of Indian economic policy is the Vijay Kelkar Committee (2002) primarily associated?",
+      options: [
+        "Tax Reforms (Direct and Indirect Taxes)",
+        "Agricultural Credit and MSP",
+        "Railways Modernisation",
+        "Disinvestment of Air India"
+      ],
+      ans: 0,
+      exp: "The Vijay Kelkar Task Forces (2002) recommended sweeping reforms in direct and indirect taxes in India, paving the way toward GST and streamlined tax slabs."
     }
   ]
 };

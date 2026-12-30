@@ -989,6 +989,19 @@ window.LUCENT_QUIZZES["hist-mod-socio"] = {
       ],
       ans: 1,
       exp: "Thomas Babington Macaulay presented his Minute on Indian Education in 1835 during Lord William Bentinck's tenure, shifting government support toward Western education in English."
+    },
+    {
+      id: 99,
+      subtopic: "Brahmo Samaj & Bengal Reformers",
+      q: "Which 19th-century social reformer is popularly called the 'Father of the Indian Renaissance' and 'Maker of Modern India'?",
+      options: [
+        "Swami Vivekananda",
+        "Swami Dayananda Saraswati",
+        "Raja Ram Mohan Roy",
+        "Ishwar Chandra Vidyasagar"
+      ],
+      ans: 2,
+      exp: "Raja Ram Mohan Roy, founder of the Atmiya Sabha (1815) and Brahmo Samaj (1828), is revered as the 'Father of the Indian Renaissance'."
     }
   ]
 };

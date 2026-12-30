@@ -1504,6 +1504,19 @@ window.LUCENT_QUIZZES["hist-anc-vedic"] = {
       ],
       ans: 3,
       exp: "Later Vedic texts show considerable advance in metallurgy, mentioning tin, silver, and iron in addition to gold and 'ayas' of the Rig Veda."
+    },
+    {
+      id: 119,
+      subtopic: "Origin of Aryans & Vedic Literature",
+      q: "From which Upanishad is India's national motto 'Satyameva Jayate' (Truth Alone Triumphs) taken?",
+      options: [
+        "Katha Upanishad",
+        "Chandogya Upanishad",
+        "Mundaka Upanishad",
+        "Brihadaranyaka Upanishad"
+      ],
+      ans: 2,
+      exp: "'Satyameva Jayate' is inscribed below the State Emblem of India and is taken from the Mundaka Upanishad."
     }
   ]
 };

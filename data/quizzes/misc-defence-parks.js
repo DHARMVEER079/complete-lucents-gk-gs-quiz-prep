@@ -1222,6 +1222,32 @@ window.LUCENT_QUIZZES["misc-defence-parks"] = {
       ],
       ans: 3,
       exp: "Lava is a popular folk dance of Minicoy Island in the Union Territory of Lakshadweep."
+    },
+    {
+      id: 93,
+      subtopic: "Classical & Folk Dances",
+      q: "Bharatanatyam and Kuchipudi are premier Indian classical dance forms originating in which two states respectively?",
+      options: [
+        "Kerala and Karnataka",
+        "Tamil Nadu and Andhra Pradesh",
+        "Odisha and Manipur",
+        "Maharashtra and Telangana"
+      ],
+      ans: 1,
+      exp: "Bharatanatyam originated in Tamil Nadu (formerly Sadir), while Kuchipudi originated in Krishna district of Andhra Pradesh."
+    },
+    {
+      id: 94,
+      subtopic: "Classical & Folk Dances",
+      q: "Sattriya, introduced in the 15th century by Bhakti saint Srimanta Sankardev and recognised as a classical dance in 2000, belongs to which state?",
+      options: [
+        "Manipur",
+        "Tripura",
+        "Assam",
+        "Odisha"
+      ],
+      ans: 2,
+      exp: "Sattriya is the classical dance form of Assam, nurtured in Vaishnava monasteries (Sattras) founded by Mahapurusha Srimanta Sankardev."
     }
   ]
 };
