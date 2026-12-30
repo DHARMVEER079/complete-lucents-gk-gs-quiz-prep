@@ -517,6 +517,19 @@ window.LUCENT_QUIZZES["hist-med-bhakti-sufi"] = {
       ],
       ans: 3,
       exp: "The Bhakti and Sufi movements influenced and inherited from each other, reformed Hinduism and liberalised Islam, encouraged social reform and regional languages, and fostered cultural synthesis."
+    },
+    {
+      id: 53,
+      subtopic: "Bhakti Saints of North & South India",
+      q: "Where was Guru Nanak Dev (founder of Sikhism, 1469–1539) born, and who was the Bhakti saint regarded as the bridge between South and North India (guru of Kabir and Ravidas)?",
+      options: [
+        "Amritsar; Tulsidas",
+        "Talwandi (Nankana Sahib); Ramananda",
+        "Kartarpur; Vallabhacharya",
+        "Patna Sahib; Chaitanya Mahaprabhu"
+      ],
+      ans: 1,
+      exp: "Guru Nanak Dev was born in 1469 at Talwandi (now Nankana Sahib, Pakistan), while Ramananda carried the Bhakti movement from South to North India and was the spiritual preceptor of Kabir and Ravidas."
     }
   ]
 };

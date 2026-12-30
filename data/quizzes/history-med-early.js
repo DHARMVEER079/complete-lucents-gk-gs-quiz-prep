@@ -1330,6 +1330,32 @@ window.LUCENT_QUIZZES["hist-med-early"] = {
       ],
       ans: 3,
       exp: "The three Hoyasala temples at Halebid, Belur, and Somanathpur in Karnataka were inscribed on the UNESCO World Heritage list on September 18, 2023."
+    },
+    {
+      id: 101,
+      subtopic: "The Chola Empire: Rulers & Administration",
+      q: "Which famous 10th-century Chola inscription from Parantaka I's reign records in detail the election rules and local self-government of village assemblies (Sabha)?",
+      options: [
+        "Aihole Inscription",
+        "Uttaramerur Inscription",
+        "Hathigumpha Inscription",
+        "Junagadh Inscription"
+      ],
+      ans: 1,
+      exp: "The Uttaramerur Inscription (Kanchipuram, Tamil Nadu) from Parantaka I's reign gives detailed rules (kudavolai lottery system) for Chola village assemblies (Ur and Sabha)."
+    },
+    {
+      id: 102,
+      subtopic: "The Chola Empire: Rulers & Administration",
+      q: "In Chola inscriptions, what did the land categories 'Vellanvagai', 'Brahmadeya', 'Shalabhoga', and 'Devadana' signify respectively?",
+      options: [
+        "Temple land, school land, non-Brahmin peasant land, Brahmin land",
+        "Non-Brahmin peasant land, land gifted to Brahmins, school maintenance land, temple-gifted land",
+        "Forest land, fallow land, irrigated land, Jain monastery land",
+        "Royal crown land, military fief, trade guild land, pasture land"
+      ],
+      ans: 1,
+      exp: "Chola inscriptions classify Vellanvagai (non-Brahmana peasant land), Brahmadeya (gifted to Brahmanas), Shalabhoga (maintenance of a school), Devadana (gifted to temples), and Pallichchhandam (donated to Jain institutions)."
     }
   ]
 };

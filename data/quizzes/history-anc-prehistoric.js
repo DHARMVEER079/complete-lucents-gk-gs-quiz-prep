@@ -640,6 +640,19 @@ window.LUCENT_QUIZZES["hist-anc-prehistoric"] = {
       ],
       ans: 1,
       exp: "Iron axes cleared dense forests and iron-tipped ploughs expanded cultivation of paddy, sugarcane, wheat, and cotton, creating the surplus behind the 16 Mahajanapadas."
+    },
+    {
+      id: 56,
+      subtopic: "Neolithic Age",
+      q: "Which Neolithic site in Balochistan provides the earliest evidence of settled agriculture (wheat and barley, c. 7000 BC), while Burzahom in Kashmir is famous for pit dwellings?",
+      options: [
+        "Chirand and Koldihwa",
+        "Mehrgarh (Balochistan) and Burzahom (Kashmir)",
+        "Daojali Hading and Piklihal",
+        "Bagor and Adamgarh"
+      ],
+      ans: 1,
+      exp: "Mehrgarh (near Bolan Pass, Balochistan) preserves the earliest evidence of wheat-barley farming and mud-brick houses, whereas Burzahom (Kashmir) features pit dwellings and dog burials alongside their masters."
     }
   ]
 };

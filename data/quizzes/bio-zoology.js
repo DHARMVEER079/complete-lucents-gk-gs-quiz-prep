@@ -2426,6 +2426,19 @@ window.LUCENT_QUIZZES["bio-zoology"] = {
       ],
       ans: 1,
       exp: "The nerve cell (neuron) is the longest cell in the human body, often reaching up to ~1 metre in length with its axon."
+    },
+    {
+      id: 301,
+      subtopic: "Human Diseases, Medical Instruments & Discoveries",
+      q: "Which disease is diagnosed by the 'Widal Test', and which insect vectors transmit Dengue, Kala-azar, and African Sleeping Sickness respectively?",
+      options: [
+        "Tuberculosis; Anopheles mosquito, Housefly, Flea",
+        "Typhoid; Aedes aegypti mosquito, Sandfly, Tsetse fly",
+        "Cholera; Culex mosquito, Tsetse fly, Sandfly",
+        "Malaria; Aedes mosquito, Rat flea, Blackfly"
+      ],
+      ans: 1,
+      exp: "The Widal test diagnoses Typhoid fever (Salmonella typhi); Aedes mosquito spreads Dengue/Chikungunya, Sandfly spreads Kala-azar (Leishmania), and Tsetse fly spreads Sleeping Sickness (Trypanosoma)."
     }
   ]
 };

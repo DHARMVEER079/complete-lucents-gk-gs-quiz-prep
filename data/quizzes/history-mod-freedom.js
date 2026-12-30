@@ -2936,6 +2936,32 @@ window.LUCENT_QUIZZES["hist-mod-freedom"] = {
       ],
       ans: 2,
       exp: "Lord Mountbatten was the last Viceroy and first Governor-General of Independent India (1947–48); C. Rajagopalachari succeeded him in June 1948 as the first and only Indian Governor-General."
+    },
+    {
+      id: 223,
+      subtopic: "19.III Extremist Phase, Swadeshi & Home Rule (1905–1917)",
+      q: "On which exact date did Lord Curzon's Partition of Bengal officially come into effect (observed as a day of mourning and Raksha Bandhan across Bengal)?",
+      options: [
+        "15 August 1905",
+        "16 October 1905",
+        "12 December 1911",
+        "7 August 1905"
+      ],
+      ans: 1,
+      exp: "Announced on 19 July 1905, the Partition of Bengal took official effect on 16 October 1905; the Swadeshi and Boycott Movement had been formally launched on 7 August 1905 at Calcutta Town Hall."
+    },
+    {
+      id: 224,
+      subtopic: "19.IV Gandhian Era: Early Satyagrahas & Facts on Gandhi",
+      q: "Which local peasant leader met Mahatma Gandhi at the 1916 Lucknow Session and persistently invited him to Champaran (Bihar, 1917) to champion indigo farmers against the Tinkathia system?",
+      options: [
+        "Braj Kishore Prasad",
+        "Rajkumar Shukla",
+        "Anugrah Narayan Sinha",
+        "Mazharul Haque"
+      ],
+      ans: 1,
+      exp: "Champaran indigo cultivator Rajkumar Shukla met Mahatma Gandhi at the 1916 Lucknow Congress and persuaded him to visit Champaran in April 1917—Gandhi's first Satyagraha in India."
     }
   ]
 };

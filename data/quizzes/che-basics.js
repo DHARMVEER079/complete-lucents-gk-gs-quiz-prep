@@ -1482,6 +1482,32 @@ window.LUCENT_QUIZZES["che-basics"] = {
       ],
       ans: 1,
       exp: "Iron (Fe) is the central metal in blood's oxygen-carrying pigment hemoglobin, whereas Magnesium (Mg) is the central metal atom in chlorophyll."
+    },
+    {
+      id: 113,
+      subtopic: "Atomic Structure, Particles & Models",
+      q: "Whose alpha-particle scattering experiment using thin gold foil (1911) led to the discovery of the tiny, dense, positively charged atomic nucleus?",
+      options: [
+        "J.J. Thomson",
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "James Chadwick"
+      ],
+      ans: 1,
+      exp: "Ernest Rutherford's gold foil experiment (1911) showed most alpha particles passed undeflected while a few bounced straight back, proving the atom has a dense positively charged nucleus."
+    },
+    {
+      id: 114,
+      subtopic: "Atomic Structure, Particles & Models",
+      q: "Match the radioactive isotopes with their primary applications: Cobalt-60, Iodine-131, and Carbon-14.",
+      options: [
+        "Nuclear fuel, thyroid treatment, smoke detectors",
+        "Cancer radiotherapy (Co-60), Thyroid/goitre diagnosis (I-131), Archaeological fossil dating (C-14)",
+        "Carbon dating (Co-60), Cancer treatment (I-131), Food irradiation (C-14)",
+        "Leak detection (Co-60), Nuclear fission (I-131), Anaemia diagnosis (C-14)"
+      ],
+      ans: 1,
+      exp: "Cobalt-60 gamma rays treat cancer; Iodine-131 diagnoses/treats thyroid/goitre disorders; Carbon-14 determines age of ancient organic fossils; Uranium-235 fuels nuclear reactors."
     }
   ]
 };

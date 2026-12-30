@@ -1418,6 +1418,45 @@ window.LUCENT_QUIZZES["comp-full"] = {
       ],
       ans: 1,
       exp: "HTTP stands for HyperText Transfer Protocol (application-layer web protocol, port 80) and URL stands for Uniform Resource Locator (web address)."
+    },
+    {
+      id: 109,
+      subtopic: "Internet, Networking & Cybersecurity",
+      q: "In the 7-layer OSI networking model, at which two layers do a Network Switch/Bridge (using MAC addresses) and a Router (using IP addresses) operate respectively?",
+      options: [
+        "Physical Layer (1) and Session Layer (5)",
+        "Data Link Layer (2) and Network Layer (3)",
+        "Network Layer (3) and Transport Layer (4)",
+        "Transport Layer (4) and Application Layer (7)"
+      ],
+      ans: 1,
+      exp: "OSI Layers (1->7): Physical, Data Link (Switch/Bridge, MAC), Network (Router, IP), Transport (TCP/UDP), Session, Presentation, Application (HTTP/SMTP/DNS)."
+    },
+    {
+      id: 110,
+      subtopic: "Internet, Networking & Cybersecurity",
+      q: "Which pair correctly matches standard internet protocols with their primary roles: SMTP, POP3/IMAP, DNS, and DHCP?",
+      options: [
+        "Receive email, send email, assign IP addresses, resolve domain names",
+        "Send email (SMTP), receive email (POP3/IMAP), resolve domain names to IPs (DNS), automatically assign IPs (DHCP)",
+        "Encrypt web pages, transfer files, block malware, compress images",
+        "Manage switches, route packets, host databases, edit documents"
+      ],
+      ans: 1,
+      exp: "SMTP sends emails; POP3/IMAP retrieve emails; DNS translates domain names (like example.com) into IP addresses; DHCP dynamically assigns IP addresses on a network."
+    },
+    {
+      id: 111,
+      subtopic: "Internet, Networking & Cybersecurity",
+      q: "How does a computer 'Worm' differ from a 'Trojan Horse' and 'Ransomware'?",
+      options: [
+        "A Worm encrypts files for payment; a Trojan replicates itself autonomously over networks",
+        "A Worm self-replicates across networks without a host file; a Trojan disguises itself as legitimate software; Ransomware locks/encrypts files demanding payment",
+        "A Trojan is hardware-only; a Worm only affects BIOS",
+        "Ransomware speeds up RAM; a Worm boosts firewall rules"
+      ],
+      ans: 1,
+      exp: "A Virus attaches to a host program; a Worm spreads autonomously across networks without a host; a Trojan disguises as harmless software; Ransomware encrypts user data until ransom is paid."
     }
   ]
 };

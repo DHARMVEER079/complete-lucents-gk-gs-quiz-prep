@@ -1248,6 +1248,45 @@ window.LUCENT_QUIZZES["misc-defence-parks"] = {
       ],
       ans: 2,
       exp: "Sattriya is the classical dance form of Assam, nurtured in Vaishnava monasteries (Sattras) founded by Mahapurusha Srimanta Sankardev."
+    },
+    {
+      id: 95,
+      subtopic: "Musical Instruments & Exponents",
+      q: "In Hindustani classical vocal music, which is considered the oldest Gharana (associated with Haddu Khan and Hassu Khan), and to which Gharana did Bharat Ratna Pandit Bhimsen Joshi belong?",
+      options: [
+        "Agra Gharana; Patiala Gharana",
+        "Gwalior Gharana; Kirana Gharana",
+        "Jaipur-Atrauli Gharana; Banaras Gharana",
+        "Rampur-Sahaswan Gharana; Mewati Gharana"
+      ],
+      ans: 1,
+      exp: "Gwalior Gharana is the oldest Hindustani Khayal Gharana; Bharat Ratna Pt. Bhimsen Joshi and Abdul Karim Khan belong to the Kirana Gharana."
+    },
+    {
+      id: 96,
+      subtopic: "Musical Instruments & Exponents",
+      q: "According to Bharata Muni's Natya Shastra four-fold classification of musical instruments, how are 'Tat', 'Sushir', 'Avanaddha', and 'Ghana' Vadya categorized?",
+      options: [
+        "Wind, String, Solid, Membrane percussion",
+        "Stringed, Wind (aerophones), Membrane-covered percussion, and Solid/Idiophone",
+        "Membrane percussion, Solid, Wind, and Electronic",
+        "Wooden, Brass, Bamboo, and Clay instruments"
+      ],
+      ans: 1,
+      exp: "Natya Shastra classifies instruments as Tat (stringed: Sitar, Sarod), Sushir (wind: Flute, Shehnai), Avanaddha (membrane drums: Tabla, Mridangam), and Ghana (solid percussion: Ghatam, Manjira)."
+    },
+    {
+      id: 97,
+      subtopic: "Classical & Folk Dances",
+      q: "With which Indian states are the famous 'Cheraw' (traditional bamboo dance) and 'Kalbelia' (UNESCO Intangible Cultural Heritage snake-charmer dance) associated respectively?",
+      options: [
+        "Manipur and Gujarat",
+        "Mizoram and Rajasthan",
+        "Nagaland and Haryana",
+        "Assam and Madhya Pradesh"
+      ],
+      ans: 1,
+      exp: "Cheraw (Bamboo dance) is a famous folk dance of Mizoram, while Kalbelia (inscribed by UNESCO in 2010, popularized by Gulabo Sapera) belongs to Rajasthan."
     }
   ]
 };

@@ -1063,6 +1063,19 @@ window.LUCENT_QUIZZES["env-biodiversity"] = {
       ],
       ans: 3,
       exp: "In India, the Ministry of Environment was established in 1980, renamed the Ministry of Environment and Forests in 1985, and renamed the Ministry of Environment, Forests and Climate Change (MoEFCC) in 2014."
+    },
+    {
+      id: 81,
+      subtopic: "In Situ Conservation, Hotspots & Biosphere Reserves",
+      q: "In which year was 'Project Elephant' launched in India, and which four global Biodiversity Hotspots extend into Indian territory?",
+      options: [
+        "1973; Thar, Deccan, Western Ghats, and Sundarbans",
+        "1992; Himalaya, Western Ghats, Indo-Burma, and Sundaland (Nicobar)",
+        "1986; Eastern Ghats, Aravalli, Himalaya, and Gangetic Plain",
+        "2002; Western Ghats, Satpura, Ladakh, and Andaman"
+      ],
+      ans: 1,
+      exp: "Project Elephant was launched in February 1992 as a Centrally Sponsored Scheme. India shares four global biodiversity hotspots: the Himalaya, Western Ghats (and Sri Lanka), Indo-Burma, and Sundaland (Nicobar Islands)."
     }
   ]
 };

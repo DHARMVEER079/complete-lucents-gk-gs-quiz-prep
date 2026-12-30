@@ -1501,6 +1501,19 @@ window.LUCENT_QUIZZES["pol-amendment-union"] = {
       ],
       ans: 2,
       exp: "Article 360 empowers the President to proclaim a Financial Emergency if India's financial stability or credit is threatened; it has never been imposed since independence."
+    },
+    {
+      id: 114,
+      subtopic: "Important Constitutional Amendment Acts",
+      q: "Which Constitutional Amendment Act (2019) introduced a 10% reservation for Economically Weaker Sections (EWS) by inserting Articles 15(6) and 16(6)?",
+      options: [
+        "101st Amendment Act",
+        "102nd Amendment Act",
+        "103rd Amendment Act",
+        "104th Amendment Act"
+      ],
+      ans: 2,
+      exp: "The 103rd Constitutional Amendment Act, 2019 added Articles 15(6) and 16(6) to provide up to 10% EWS quota; the 101st introduced GST, 102nd gave constitutional status to NCBC, and 104th ended Anglo-Indian reserved seats."
     }
   ]
 };

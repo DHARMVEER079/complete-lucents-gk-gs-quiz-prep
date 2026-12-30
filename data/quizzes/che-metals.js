@@ -1069,6 +1069,19 @@ window.LUCENT_QUIZZES["che-metals"] = {
       options: ["Sodium hydroxide (NaOH)","Sodium benzoate (C6H5COONa)","Sodium hypochlorite (NaOCl)","Sodium arsenite (Na3AsO3)"],
       ans: 1,
       exp: "Sodium benzoate (C6H5COONa), along with table salt, sugar, vegetable oils, and salts of sorbic and propanoic acids, prevents microbial spoilage of food."
+    },
+    {
+      id: 133,
+      subtopic: "Metallurgy, Ores & Alloys",
+      q: "Which lightweight alloy of Aluminium, Copper, Magnesium, and Manganese is extensively used in constructing aircraft bodies and aerospace parts?",
+      options: [
+        "Nichrome",
+        "Duralumin",
+        "Bell metal",
+        "Constantan"
+      ],
+      ans: 1,
+      exp: "Duralumin (~95% Al, 4% Cu, 0.5% Mg, 0.5% Mn) combines high strength with low density, making it ideal for aircraft manufacturing."
     }
   ]
 };

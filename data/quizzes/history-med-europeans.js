@@ -958,6 +958,19 @@ window.LUCENT_QUIZZES["hist-med-europeans"] = {
       ],
       ans: 0,
       exp: "The Portuguese lost Hugli to Mughal noble Qasim Khan in 1631, gave Bombay as dowry to Charles II in 1661, and lost Salsette and Bassein to the Marathas in 1739."
+    },
+    {
+      id: 73,
+      subtopic: "The Dutch & The Danish",
+      q: "In which 1759 battle did the British East India Company decisively defeat the Dutch forces, ending Dutch political ambitions in India?",
+      options: [
+        "Battle of Wandiwash (1760)",
+        "Battle of Bedara / Chinsurah (1759)",
+        "Battle of Swally (1612)",
+        "Battle of Colachel (1741)"
+      ],
+      ans: 1,
+      exp: "The Battle of Bedara (also called Chinsurah / Hooghly, November 1759) resulted in a decisive British victory over the Dutch East India Company (while the earlier Battle of Swally in 1612 saw the English defeat the Portuguese)."
     }
   ]
 };

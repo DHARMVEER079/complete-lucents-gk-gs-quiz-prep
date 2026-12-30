@@ -1468,6 +1468,19 @@ window.LUCENT_QUIZZES["geo-earth-time"] = {
       ],
       ans: 3,
       exp: "An eclipse occurs when the Sun, Moon, and Earth are in a straight line—either with the Moon between the Sun and Earth (solar eclipse) or the Earth between the Sun and Moon (lunar eclipse)."
+    },
+    {
+      id: 113,
+      subtopic: "Earth's Spheres, Latitude & Longitude",
+      q: "Where on the Earth's surface does the Equator (0° latitude) intersect the Prime Meridian (0° longitude)?",
+      options: [
+        "Indian Ocean, off the coast of Kenya",
+        "Pacific Ocean, near the Galapagos Islands",
+        "Atlantic Ocean, in the Gulf of Guinea off the west coast of Africa",
+        "Mediterranean Sea, south of Italy"
+      ],
+      ans: 2,
+      exp: "0° latitude and 0° longitude intersect in the eastern Atlantic Ocean in the Gulf of Guinea, west of Africa."
     }
   ]
 };

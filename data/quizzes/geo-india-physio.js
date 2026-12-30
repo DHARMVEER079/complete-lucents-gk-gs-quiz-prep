@@ -1815,6 +1815,32 @@ window.LUCENT_QUIZZES["geo-india-physio"] = {
       ],
       ans: 0,
       exp: "Kangchenjunga (8,586 m, Sikkim-Nepal) is India's highest peak in the Himalayas; Guru Shikhar (1,722 m, Mount Abu) is the highest peak of the Aravalli Range; and Anamudi (2,695 m, Kerala) is the highest peak of Peninsular India and the Western Ghats."
+    },
+    {
+      id: 142,
+      subtopic: "Plains, Plateaus, Coastal Plains, Desert & Islands",
+      q: "In the Northern Plains of India, how do 'Khadar' and 'Bhangar' alluvial deposits differ?",
+      options: [
+        "Khadar is older upland alluvium; Bhangar is newer floodplain silt",
+        "Khadar is newer, fertile floodplain alluvium deposited annually; Bhangar is older upland alluvium with calcareous Kankar nodules",
+        "Khadar is black volcanic soil; Bhangar is coastal saline soil",
+        "Khadar is pebble-rich foothill zone; Bhangar is marshy Terai belt"
+      ],
+      ans: 1,
+      exp: "Bhabar (pebble belt) -> Terai (marshy) -> Bhangar (older alluvium containing Kankar) -> Khadar (newer, intensely fertile floodplain alluvium)."
+    },
+    {
+      id: 143,
+      subtopic: "Climatic Diversity & Soil Resources of India",
+      q: "Which high-altitude Asian plateau heats intensely during summer, creating low pressure and strengthening the Indian Southwest Monsoon circulation?",
+      options: [
+        "Pamir Plateau",
+        "Deccan Plateau",
+        "Tibetan Plateau",
+        "Chotanagpur Plateau"
+      ],
+      ans: 2,
+      exp: "Intense summer heating of the Tibetan Plateau (~4,500 m elevation) generates an upper-air anticyclone and Tropical Easterly Jet, strengthening the Indian Southwest Monsoon."
     }
   ]
 };

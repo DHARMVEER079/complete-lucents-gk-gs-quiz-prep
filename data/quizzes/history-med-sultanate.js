@@ -1235,6 +1235,19 @@ window.LUCENT_QUIZZES["hist-med-sultanate"] = {
       ],
       ans: 1,
       exp: "Alauddin Hasan Bahman Shah (popularly known as Hasan Gangu) established the Bahmani Sultanate in 1347 AD with Gulbarga as its initial capital."
+    },
+    {
+      id: 94,
+      subtopic: "Vijayanagara Empire",
+      q: "In the Battle of Talikota (Rakshasa-Tangadi, January 1565) that shattered Vijayanagara's power under Rama Raya, which four Deccan Sultanates fought together against Vijayanagara?",
+      options: [
+        "Delhi, Bengal, Jaunpur, and Malwa",
+        "Bijapur, Ahmadnagar, Golconda, and Bidar",
+        "Berar, Gujarat, Khandesh, and Mysore",
+        "Golconda, Madurai, Tanjore, and Travancore"
+      ],
+      ans: 1,
+      exp: "In January 1565 at the Battle of Talikota (Rakshasa-Tangadi), the combined alliance of Bijapur, Ahmadnagar, Golconda, and Bidar (Berar abstained) defeated Aliya Rama Raya of Vijayanagara."
     }
   ]
 };
