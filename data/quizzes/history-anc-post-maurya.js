@@ -880,6 +880,32 @@ window.LUCENT_QUIZZES["hist-anc-post-maurya"] = {
       ],
       ans: 2,
       exp: "The anonymous 'Periplus of the Erythraean Sea' refers to the port of Arikamedu near Puducherry by the name 'Podeku' (Poduke)."
+    },
+    {
+      id: 73,
+      subtopic: "Kushans, Art Schools & Maritime Trade",
+      q: "Which famous Ayurveda physician (author of Charaka Samhita) and Buddhist poet-philosopher (author of Buddhacharita) adorned the court of Kushan king Kanishka?",
+      options: [
+        "Sushruta and Kalidasa",
+        "Charaka and Ashvaghosha",
+        "Dhanvantari and Aryabhata",
+        "Vagbhata and Nagarjuna"
+      ],
+      ans: 1,
+      exp: "Charaka (author of Charaka Samhita) and Ashvaghosha (author of Buddhacharita and vice-president of the 4th Buddhist Council) were contemporaries at Kanishka's court."
+    },
+    {
+      id: 74,
+      subtopic: "Satavahana Dynasty",
+      q: "The Satavahana rulers of the Deccan are particularly famous for issuing the majority of their coins in which metal?",
+      options: [
+        "Pure Gold",
+        "Lead (along with potin, copper, and silver)",
+        "Nickel",
+        "Platinum"
+      ],
+      ans: 1,
+      exp: "Unlike the Kushans and Guptas known for gold coins, the Satavahanas issued coins predominantly in lead (plus potin, copper, and silver)."
     }
   ]
 };

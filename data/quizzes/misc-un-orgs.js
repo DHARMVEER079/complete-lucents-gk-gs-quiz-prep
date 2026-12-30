@@ -1312,6 +1312,32 @@ window.LUCENT_QUIZZES["misc-un-orgs"] = {
       ],
       ans: 3,
       exp: "In the Armed Forces rank equivalence: Major = Squadron Leader = Lieutenant Commander; Captain = Flight Lieutenant = Lieutenant; and Lieutenant = Flying Officer = Sub Lieutenant."
+    },
+    {
+      id: 101,
+      subtopic: "United Nations: Origin, Charter & Organs",
+      q: "When is United Nations Day celebrated (marking the UN Charter entering into force in 1945), and where is the International Court of Justice (ICJ) headquartered?",
+      options: [
+        "10 December; Geneva, Switzerland",
+        "24 October; The Hague, Netherlands",
+        "1 May; Vienna, Austria",
+        "16 September; Paris, France"
+      ],
+      ans: 1,
+      exp: "The UN was founded on 24 October 1945 (celebrated as UN Day); five UN organs are in New York, while the International Court of Justice (ICJ) is located in The Hague, Netherlands."
+    },
+    {
+      id: 102,
+      subtopic: "United Nations: Origin, Charter & Organs",
+      q: "Which headquarters matching for international bodies is completely accurate?",
+      options: [
+        "WHO & WTO: Geneva; UNESCO: Paris; IMF & World Bank: Washington, D.C.; FAO: Rome",
+        "WHO & UNESCO: New York; WTO: Vienna; World Bank: Geneva; FAO: Paris",
+        "UNESCO: London; IAEA: Geneva; NATO: Washington, D.C.; ILO: Rome",
+        "UNICEF: Geneva; UNEP: Vienna; ADB: Paris; IMF: New York"
+      ],
+      ans: 0,
+      exp: "WHO, WTO, and ILO are headquartered in Geneva; UNESCO in Paris; IMF and World Bank in Washington, D.C.; FAO in Rome; and IAEA/OPEC in Vienna."
     }
   ]
 };

@@ -1001,6 +1001,32 @@ window.LUCENT_QUIZZES["misc-sports"] = {
       ],
       ans: 3,
       exp: "The first press briefing of Operation Sindoor on May 7, 2025 was led by Colonel Sophia Quraishi and Wing Commander Vyomika Singh."
+    },
+    {
+      id: 121,
+      subtopic: "Cups, Trophies & Stadia",
+      q: "Which famous trophies are correctly paired with their sports: Thomas & Uber Cup, Durand & Santosh Trophy, and Ranji & Deodhar Trophy?",
+      options: [
+        "Hockey, Cricket, Football",
+        "Badminton, Football, Cricket",
+        "Lawn Tennis, Hockey, Basketball",
+        "Table Tennis, Football, Hockey"
+      ],
+      ans: 1,
+      exp: "Thomas Cup (men) & Uber Cup (women) belong to Badminton; Durand Cup & Santosh Trophy belong to Football; and Ranji, Deodhar, & Irani Trophies belong to Cricket."
+    },
+    {
+      id: 122,
+      subtopic: "Olympic Games",
+      q: "Who became the first Indian athlete to win an individual Olympic Gold Medal (in Men's 10m Air Rifle at the 2008 Beijing Olympics)?",
+      options: [
+        "K.D. Jadhav",
+        "Rajyavardhan Singh Rathore",
+        "Abhinav Bindra",
+        "Neeraj Chopra"
+      ],
+      ans: 2,
+      exp: "Abhinav Bindra won India's first individual Olympic Gold Medal in shooting at Beijing 2008 (followed in athletics by Neeraj Chopra's javelin Gold at Tokyo 2020)."
     }
   ]
 };

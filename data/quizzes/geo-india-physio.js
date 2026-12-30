@@ -1802,6 +1802,19 @@ window.LUCENT_QUIZZES["geo-india-physio"] = {
       ],
       ans: 3,
       exp: "Sugar is India's second most important agro-based industry (India produces ~8% of world sugar). The first factory was set up in 1840 at Betia (Bihar), modern lines began in 1903 in Bihar, and actual production took off in 1931 with central protection; Maharashtra (>1/3rd) leads, followed by Uttar Pradesh."
+    },
+    {
+      id: 141,
+      subtopic: "The Himalayas & Mountain Peaks",
+      q: "Which option correctly matches India's notable mountain peaks with their respective mountain ranges: Kangchenjunga, Guru Shikhar, and Anamudi?",
+      options: [
+        "Eastern Himalayas (Sikkim), Aravalli Range (Rajasthan), Western Ghats / Anaimalai (Kerala)",
+        "Karakoram Range, Vindhya Range, Eastern Ghats",
+        "Zaskar Range, Satpura Range, Nilgiri Hills",
+        "Garhwal Himalayas, Maikal Range, Cardamom Hills"
+      ],
+      ans: 0,
+      exp: "Kangchenjunga (8,586 m, Sikkim-Nepal) is India's highest peak in the Himalayas; Guru Shikhar (1,722 m, Mount Abu) is the highest peak of the Aravalli Range; and Anamudi (2,695 m, Kerala) is the highest peak of Peninsular India and the Western Ghats."
     }
   ]
 };

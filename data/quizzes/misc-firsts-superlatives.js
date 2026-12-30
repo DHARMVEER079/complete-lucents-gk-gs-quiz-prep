@@ -1379,6 +1379,19 @@ window.LUCENT_QUIZZES["misc-firsts-superlatives"] = {
       ],
       ans: 2,
       exp: "Mardeka is published from Jakarta (Indonesia), whereas Eastern Sun is published from Singapore. Dawn (Karachi), La Repubblica (Rome), and Khaleej Times (Dubai) are correctly matched."
+    },
+    {
+      id: 106,
+      subtopic: "Firsts in India (Female)",
+      q: "Who were the first Indian woman IPS officer and the first Indian woman to climb Mount Everest (1984) respectively?",
+      options: [
+        "Anna Chandy and Santosh Yadav",
+        "Kiran Bedi and Bachendri Pal",
+        "Fathima Beevi and Arunima Sinha",
+        "Sarojini Naidu and Kalpana Chawla"
+      ],
+      ans: 1,
+      exp: "Kiran Bedi (1972 batch) became India's first woman IPS officer, and Bachendri Pal became the first Indian woman to summit Mount Everest on 23 May 1984."
     }
   ]
 };

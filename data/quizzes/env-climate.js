@@ -949,6 +949,19 @@ window.LUCENT_QUIZZES["env-climate"] = {
       ],
       ans: 2,
       exp: "Medha Patkar and Baba Amte led the Narmada Bachao Andolan (1985) against large dams on the Narmada river, while Sundar Lal Bahuguna led the Tehri Dam Conflict (1990) on the Bhagirathi river."
+    },
+    {
+      id: 73,
+      subtopic: "Constitutional Provisions, Laws & Institutions",
+      q: "Which chronological combination correctly matches India's landmark environmental laws and programmes with their years of enactment/launch?",
+      options: [
+        "Wildlife Protection Act (1986), Environment Protection Act (1972), Project Tiger (1992)",
+        "Wildlife Protection Act (1972), Project Tiger (1973), Forest Conservation Act (1980), Environment Protection Act (1986)",
+        "Project Tiger (1972), Wildlife Protection Act (1973), Forest Conservation Act (1986), Environment Protection Act (1992)",
+        "Biological Diversity Act (1986), Wildlife Protection Act (1973), Project Elephant (1972)"
+      ],
+      ans: 1,
+      exp: "The Wildlife Protection Act was enacted in 1972, Project Tiger launched in April 1973, Forest (Conservation) Act in 1980, and the umbrella Environment (Protection) Act in 1986 (Project Elephant began in 1992; Biological Diversity Act in 2002)."
     }
   ]
 };

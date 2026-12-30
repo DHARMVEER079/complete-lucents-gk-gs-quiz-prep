@@ -715,6 +715,19 @@ window.LUCENT_QUIZZES["hist-anc-sources"] = {
       ],
       ans: 1,
       exp: "Indo-Greek rulers issued bilingual portrait coins (Greek + Kharoshthi), allowing scholars to reconstruct their dynasties accurately."
+    },
+    {
+      id: 61,
+      subtopic: "Historical, Semi-Historical & Biographical Texts",
+      q: "Who authored 'Rajatarangini' (River of Kings, 12th century AD), a celebrated Sanskrit historical chronicle of the kings of Kashmir?",
+      options: [
+        "Banabhatta",
+        "Bilhana",
+        "Kalhana",
+        "Sandhyakara Nandi"
+      ],
+      ans: 2,
+      exp: "Kashmiri historian Kalhana wrote 'Rajatarangini' (c. 1148–50 AD) during the reign of Jayasimha, tracing the history of Kashmir."
     }
   ]
 };

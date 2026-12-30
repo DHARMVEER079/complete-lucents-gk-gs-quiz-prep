@@ -910,6 +910,19 @@ window.LUCENT_QUIZZES["ac-sculpture"] = {
       ],
       ans: 1,
       exp: "Ram Vanji (R.V.) Sutar (born 1925) is the renowned Indian sculptor behind the Statue of Unity (2018, Narmada) and the Statue of Prosperity (2022, Bengaluru)."
+    },
+    {
+      id: 69,
+      subtopic: "Post-Mauryan: Amaravati, Gandhar & Mathura Styles",
+      q: "Which pair correctly distinguishes the stones predominantly used in the Gandhara, Mathura, and Amaravati schools of Indian sculpture?",
+      options: [
+        "Gandhara: White marble; Mathura: Bluish-grey schist; Amaravati: Spotted red sandstone",
+        "Gandhara: Bluish-grey schist (Greco-Buddhist); Mathura: Spotted red sandstone; Amaravati: White marble/limestone",
+        "Gandhara: Black basalt; Mathura: Granite; Amaravati: Terracotta",
+        "Gandhara: White limestone; Mathura: Grey granite; Amaravati: Red sandstone"
+      ],
+      ans: 1,
+      exp: "Gandhara School (Greco-Roman influence, Kushan patronage) used bluish-grey schist/stucco, Mathura School (indigenous) used spotted red sandstone, and Amaravati School (Satavahana/Ikshvaku) used white marble/limestone."
     }
   ]
 };

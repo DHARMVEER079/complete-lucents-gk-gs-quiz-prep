@@ -973,6 +973,32 @@ window.LUCENT_QUIZZES["bio-botany"] = {
       options: ["Zero population growth", "Population explosion", "Biotic potential", "Maximum mortality"],
       ans: 0,
       exp: "When the birth rate equals the death rate, it results in zero population growth, which is called demographic transition."
+    },
+    {
+      id: 121,
+      subtopic: "Photosynthesis & Plant Hormones",
+      q: "Which gaseous plant hormone promotes fruit ripening, and which plant hormone acts as a growth inhibitor inducing stomatal closure and seed dormancy?",
+      options: [
+        "Auxin; Gibberellin",
+        "Ethylene; Abscisic Acid (ABA)",
+        "Cytokinin; Florigen",
+        "Gibberellin; Auxin"
+      ],
+      ans: 1,
+      exp: "Ethylene is the only gaseous plant hormone responsible for natural ripening of fruits, while Abscisic Acid (ABA) is the stress/inhibitory hormone causing dormancy and stomatal closure."
+    },
+    {
+      id: 122,
+      subtopic: "Ecology, Nitrogen Cycle & Pollution",
+      q: "Which symbiotic bacterium lives in the root nodules of leguminous plants (peas, beans, pulses) and converts atmospheric nitrogen into ammonia?",
+      options: [
+        "Lactobacillus",
+        "Rhizobium",
+        "Mycobacterium",
+        "Vibrio"
+      ],
+      ans: 1,
+      exp: "Rhizobium is a symbiotic nitrogen-fixing bacterium residing in the root nodules of legumes, converting atmospheric N2 into usable nitrogen compounds."
     }
   ]
 };

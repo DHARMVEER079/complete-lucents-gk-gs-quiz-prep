@@ -1269,6 +1269,19 @@ window.LUCENT_QUIZZES["ac-architecture"] = {
       ],
       ans: 3,
       exp: "Viceregal Lodge Estate (built in 1902) in Delhi was later converted into Delhi University."
+    },
+    {
+      id: 101,
+      subtopic: "Early Medieval Temple Styles: Nagar, Vesar & Dravida",
+      q: "Built in the 11th century AD by Chola ruler Rajaraja I in Thanjavur (Tamil Nadu), the granite Brihadisvara (Rajarajesvara) Temple is a pinnacle of which architectural style?",
+      options: [
+        "Nagara Style",
+        "Dravida Style",
+        "Vesara Style",
+        "Kalinga Style"
+      ],
+      ans: 1,
+      exp: "The Brihadisvara Temple at Thanjavur (completed c. 1010 AD by Chola king Rajaraja I) is the grandest monument of South Indian Dravida temple architecture (stepped pyramidal Vimana and Gopurams)."
     }
   ]
 };

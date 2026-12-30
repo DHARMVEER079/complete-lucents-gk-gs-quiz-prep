@@ -949,6 +949,32 @@ window.LUCENT_QUIZZES["geo-lithosphere"] = {
       ],
       ans: 3,
       exp: "A sand bar is a narrow embankment of sand deposited near the coast, and the shallow lake trapped between the sand bar and the sea coast is a Lagoon—locally called a Kayal in Kerala."
+    },
+    {
+      id: 73,
+      subtopic: "Earthquakes & Seismic Waves",
+      q: "Which instrument detects and records seismic waves, which logarithmic scale measures earthquake magnitude, and where does the Circum-Pacific 'Ring of Fire' lie?",
+      options: [
+        "Barometer; Beaufort scale; Atlantic Ocean",
+        "Seismograph; Richter scale; Pacific Ocean basin",
+        "Anemometer; Mercalli scale; Indian Ocean basin",
+        "Hygrometer; Kelvin scale; Arctic Ocean basin"
+      ],
+      ans: 1,
+      exp: "A Seismograph records seismic waves (P, S, and destructive surface L-waves); the Richter scale measures earthquake magnitude; and ~68%+ of earthquakes and volcanoes occur in the Pacific 'Ring of Fire'."
+    },
+    {
+      id: 74,
+      subtopic: "Volcanoes & World Distribution",
+      q: "Which active volcano in Italy's Aeolian Islands is famously called the 'Lighthouse of the Mediterranean' due to its continuous glowing eruptions?",
+      options: [
+        "Mount Vesuvius",
+        "Mount Etna",
+        "Mount Stromboli",
+        "Mount Kilimanjaro"
+      ],
+      ans: 2,
+      exp: "Mount Stromboli in the Tyrrhenian Sea (Italy) erupts almost continuously and is known as the 'Lighthouse of the Mediterranean'."
     }
   ]
 };

@@ -1124,6 +1124,19 @@ window.LUCENT_QUIZZES["pol-local-bodies"] = {
       ],
       ans: 1,
       exp: "The 92nd Constitutional Amendment Act, 2003 added Maithili, Dogri, Bodo, and Santhali to the Eighth Schedule, bringing the total to 22 languages."
+    },
+    {
+      id: 85,
+      subtopic: "41. Public Service Commissions",
+      q: "Under Article 316, what is the tenure (term / upper age limit) of the Chairman and Members of the Union Public Service Commission (UPSC) vs. a State Public Service Commission (SPSC)?",
+      options: [
+        "5 years or 65 years for UPSC; 5 years or 60 years for SPSC",
+        "6 years or 65 years of age for UPSC; 6 years or 62 years of age for SPSC",
+        "6 years or 70 years for UPSC; 6 years or 65 years for SPSC",
+        "5 years or 62 years for both UPSC and SPSC"
+      ],
+      ans: 1,
+      exp: "UPSC members hold office for 6 years or until age 65 (whichever is earlier), while SPSC members serve 6 years or until age 62 (Article 316); both are removable only by the President."
     }
   ]
 };

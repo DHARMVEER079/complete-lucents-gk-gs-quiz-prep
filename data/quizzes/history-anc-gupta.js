@@ -1487,6 +1487,32 @@ window.LUCENT_QUIZZES["hist-anc-gupta"] = {
       ],
       ans: 1,
       exp: "Supporters of the 'Golden Age' view point to the enlightened character of Gupta government—characterised by light taxes and mild punishment—alongside the revival of Hinduism with tolerance of all other religions."
+    },
+    {
+      id: 113,
+      subtopic: "Origins, Early Rulers & Chandragupta I",
+      q: "Who was the original founder of the Gupta dynasty (late 3rd century AD), later succeeded by Ghatotkacha and real imperial founder Chandragupta I?",
+      options: [
+        "Sri Gupta",
+        "Samudragupta",
+        "Kumaragupta I",
+        "Skandagupta"
+      ],
+      ans: 0,
+      exp: "Sri Gupta (bearing the title Maharaja) founded the Gupta dynasty; Chandragupta I (319–335 AD) was the first independent ruler to adopt the title Maharajadhiraja and start the Gupta Era."
+    },
+    {
+      id: 114,
+      subtopic: "Samudragupta & Chandragupta II",
+      q: "Which Gupta emperor was termed the 'Napoleon of India' by British historian V.A. Smith for his undefeated military campaigns across northern and southern India?",
+      options: [
+        "Chandragupta I",
+        "Samudragupta",
+        "Chandragupta II",
+        "Skandagupta"
+      ],
+      ans: 1,
+      exp: "Historian Vincent A. Smith called Samudragupta (335–375 AD) the 'Napoleon of India' due to his extensive conquests recorded in Harishena's Prayag Prashasti."
     }
   ]
 };

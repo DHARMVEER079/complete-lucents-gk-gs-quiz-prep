@@ -341,6 +341,24 @@
     .exp-box { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--info-bg); border: 1px solid rgba(2,132,199,0.28); font-size: 0.84em; }
 
     .mobile-only-btn { display: none; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 10px; margin-top: 10px; }
+    .guide-item { border: 1.5px solid var(--border); border-radius: 12px; padding: 12px; background: var(--card-2); font-size: 0.84em; }
+    .guide-item h4 { margin: 0 0 5px; font-size: 0.96em; color: var(--primary); display: flex; align-items: center; gap: 6px; }
+    .guide-item p { margin: 0; color: var(--muted); line-height: 1.45; }
+    .custom-range-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; padding: 8px 10px; border-radius: 10px; background: var(--card); border: 1px solid var(--border); font-size: 0.82em; }
+    .custom-range-box input[type="number"] {
+      width: 68px; padding: 5px 7px; border-radius: 7px; border: 1.5px solid var(--border);
+      background: var(--card-2); color: var(--text); font-weight: 700; font-size: 0.95em; text-align: center;
+    }
+    .guide-modal {
+      position: fixed; inset: 0; z-index: 999; background: rgba(15, 23, 42, 0.62);
+      display: flex; align-items: center; justify-content: center; padding: 14px;
+    }
+    .guide-modal-card {
+      max-width: 920px; width: 100%; max-height: 88vh; overflow-y: auto;
+      background: var(--card); color: var(--text); border: 1.5px solid var(--border);
+      border-radius: 18px; padding: 18px 20px; box-shadow: var(--shadow);
+    }
     @media (max-width: 900px) {
       .mobile-only-btn { display: inline-flex; }
       #palettePanel.mobile-collapsed { display: none; }
@@ -374,6 +392,7 @@
       </div>
       <div class="topbar-controls">
         <button id="homeBtn" class="top-btn hidden">🏠 All Sections</button>
+        <button id="howToUseBtn" class="top-btn" title="How to Use & Features Guide">❓ Guide</button>
         <div class="zoom-group" title="Adjust screen zoom">
           <button id="zoomOutBtn" aria-label="Zoom Out">A−</button>
           <span id="zoomLabel" class="zoom-label">100%</span>
@@ -422,7 +441,55 @@
       </div>
 
       <div id="treeGrid" class="tree-grid"></div>
+
+      <!-- HOW TO USE & TOP FEATURES GUIDE -->
+      <section class="card" style="margin-top:16px;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+          <div>
+            <h3 style="margin:0; font-size:1.05em;">📖 How to Use &amp; Top Features Guide</h3>
+            <p style="margin:2px 0 0; font-size:0.82em; color:var(--muted);">Built for SSC CGL / CHSL / MTS / RRB NTPC prep — works offline, mobile-friendly, and saves progress locally.</p>
+          </div>
+          <button id="toggleHomeGuideBtn" class="btn" style="padding:6px 12px; font-size:0.78em;">Hide / Show Guide</button>
+        </div>
+        <div id="homeGuideBody" class="guide-grid">
+          <div class="guide-item">
+            <h4>⚡ Grand Mix &amp; Subject Mix</h4>
+            <p>Use <strong>⚡ Grand Mix</strong> at top for all 12 subjects mixed together, or click <strong>⚡ Mix</strong> on any subject card (or inside Test Setup) to practice mixed questions across every chapter of that subject.</p>
+          </div>
+          <div class="guide-item">
+            <h4>🎯 Question Ranges &amp; Custom Q#</h4>
+            <p>Pick <strong>15 / 25 / 30 / 40 / 50 / Full</strong>, choose <strong>Random Mix</strong> vs. <strong>Sequential Sets (Q1–Q30...)</strong>, or pick <strong>🎯 Custom</strong> to set any random mix count or exact <strong>From Q# – To Q#</strong> range.</p>
+          </div>
+          <div class="guide-item">
+            <h4>⏱ Exam Timers (SSC Pace)</h4>
+            <p><strong>SSC CGL / CHSL Pace</strong> allocates <code>36 sec/Q</code> (15 min per 25 Qs). Switch to <strong>Rapid Speed Drill</strong> (<code>24 sec/Q</code>) or <strong>No Timer</strong> for untimed revision.</p>
+          </div>
+          <div class="guide-item">
+            <h4>📊 Dual Scoring (+2.0 / -0.5)</h4>
+            <p>Results appear after Submit with both <strong>Total Score (Overall Basis)</strong> and <strong>Attempted-Only Score (Excluding Skipped)</strong> to measure accuracy separately from coverage.</p>
+          </div>
+          <div class="guide-item">
+            <h4>🩺 4 Reality-Check Diagnostics</h4>
+            <p>See exact <strong>Negative-Marking Penalty Loss</strong>, <strong>Direct vs. Marked-for-Review Accuracy</strong>, <strong>Speed Verdict vs. 36s/Q</strong>, and a <strong>Sub-topic Breakdown Table</strong> showing weak spots.</p>
+          </div>
+          <div class="guide-item">
+            <h4>👁 5 Themes, Zoom &amp; Reattempts</h4>
+            <p>Pick <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong> (outdoor glare-ready), or <strong>Night Dark</strong>, zoom with <strong>A− / A+</strong>, resume anytime, and auto-shuffle A/B/C/D options on reattempts.</p>
+          </div>
+        </div>
+      </section>
     </section>
+
+    <!-- GLOBAL GUIDE MODAL (accessible from Setup / Test / Results) -->
+    <div id="guideModal" class="guide-modal hidden" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+      <div class="guide-modal-card">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding-bottom:10px; border-bottom:1px solid var(--border);">
+          <h3 id="guideModalTitle" style="margin:0; font-size:1.1em;">📖 How to Use Complete Lucent's GK-GS Quiz Prep</h3>
+          <button id="closeGuideModalBtn" class="btn" style="padding:6px 12px; font-size:0.82em;">✕ Close</button>
+        </div>
+        <div id="guideModalGrid" class="guide-grid"></div>
+      </div>
+    </div>
 
     <!-- VIEW 2: TEST SETUP -->
     <section id="viewSetup" class="card hidden">
@@ -434,7 +501,10 @@
             <h2 id="setupTitle" style="margin:4px 0 0; font-size:1.22em;"></h2>
           </div>
         </div>
-        <div id="setupHistoryPill"></div>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+          <button id="switchToSubjMixBtn" class="btn btn-primary hidden" style="padding:6px 11px; font-size:0.78em;"></button>
+          <div id="setupHistoryPill"></div>
+        </div>
       </div>
 
       <div id="shuffleNotice" class="hidden" style="margin-top:12px; padding:10px 12px; border-radius:10px; background:var(--warn-bg); border:1px solid rgba(217,119,6,0.35); font-size:0.84em;">
@@ -443,12 +513,13 @@
 
       <div class="setup-grid">
         <div class="setup-box">
-          <label class="title">1. Sub-topic &amp; Question Range (30 / 40 / 50 / Full)</label>
+          <label class="title">1. Sub-topic, Mix &amp; Question Range</label>
           <select id="setupSubtopic" style="width:100%; padding:8px 10px; border-radius:8px; border:1.5px solid var(--border); background:var(--card); color:var(--text); font-size:0.85em; margin-bottom:8px;"></select>
           <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px;" id="countChoices"></div>
-          <div id="rangeSliceBox" class="hidden" style="margin-top:8px; padding-top:8px; border-top:1px dashed var(--border);">
-            <div style="display:flex; gap:6px; margin-bottom:6px;" id="pickModeChoices"></div>
+          <div id="rangeSliceBox" style="margin-top:8px; padding-top:8px; border-top:1px dashed var(--border);">
+            <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:6px;" id="pickModeChoices"></div>
             <select id="setupSlice" class="hidden" style="width:100%; padding:7px 9px; border-radius:8px; border:1.5px solid var(--border); background:var(--card); color:var(--text); font-size:0.82em;"></select>
+            <div id="customRangePanel" class="custom-range-box hidden"></div>
           </div>
         </div>
 
@@ -884,11 +955,28 @@
       if (!quiz) return;
       const hist = app.history[quizKey];
       const defCount = defaultQuick && quiz.questions.length >= 30 ? "30" : "ALL";
+      const isSpecialMix = quizKey === "__GRAND_MIX__" || quizKey.startsWith("__SUBJ_MIX__:");
+      const subjObj = window.LUCENT_INDEX.find(s => s.name === subjectName);
       app.setup = {
         quizKey, subjectName, subtopic: "ALL", count: defCount,
         pickMode: "random", sliceIdx: 0, timerMode: "cgl",
-        shuffleOptions: Boolean(hist && hist.attempts > 0)
+        shuffleOptions: Boolean(hist && hist.attempts > 0),
+        fullShuffleQs: isSpecialMix,
+        customMode: "count",
+        customCount: Math.min(30, quiz.questions.length),
+        customFrom: 1,
+        customTo: Math.min(30, quiz.questions.length),
+        customShuffleOrder: true
       };
+
+      const switchBtn = el("switchToSubjMixBtn");
+      if (!isSpecialMix && subjObj) {
+        switchBtn.classList.remove("hidden");
+        switchBtn.textContent = `⚡ Switch to ${subjObj.name} Mix`;
+        switchBtn.onclick = () => openSetup(`__SUBJ_MIX__:${subjObj.id}`, subjObj.name, true);
+      } else {
+        switchBtn.classList.add("hidden");
+      }
 
       el("setupSubjectBadge").textContent = subjectName;
       el("setupTitle").textContent = quiz.title;
@@ -907,16 +995,27 @@
     function getSetupPool() {
       const quiz = getQuizObject(app.setup.quizKey);
       let pool = app.setup.subtopic === "ALL" ? quiz.questions : quiz.questions.filter(q => q.subtopic === app.setup.subtopic);
-      if (app.setup.count !== "ALL") {
-        const n = Number(app.setup.count);
-        if (pool.length > n) {
-          if (app.setup.pickMode === "slice") {
-            const start = app.setup.sliceIdx * n;
-            pool = pool.slice(start, start + n);
-          } else {
-            pool = shuffleArray(pool).slice(0, n);
-          }
+      if (app.setup.count === "ALL") {
+        return app.setup.fullShuffleQs ? shuffleArray(pool) : pool;
+      }
+      if (app.setup.count === "CUSTOM") {
+        if (app.setup.customMode === "range") {
+          const fromIdx = Math.max(1, Math.min(pool.length, Number(app.setup.customFrom) || 1));
+          const toIdx = Math.max(fromIdx, Math.min(pool.length, Number(app.setup.customTo) || pool.length));
+          let sliced = pool.slice(fromIdx - 1, toIdx);
+          if (app.setup.customShuffleOrder) sliced = shuffleArray(sliced);
+          return sliced;
         }
+        const cnt = Math.max(1, Math.min(pool.length, Number(app.setup.customCount) || 1));
+        return shuffleArray(pool).slice(0, cnt);
+      }
+      const n = Number(app.setup.count);
+      if (pool.length > n) {
+        if (app.setup.pickMode === "slice") {
+          const start = app.setup.sliceIdx * n;
+          return pool.slice(start, start + n);
+        }
+        return shuffleArray(pool).slice(0, n);
       }
       return pool;
     }
@@ -924,39 +1023,106 @@
     function renderSetupChoices() {
       const quiz = getQuizObject(app.setup.quizKey);
       const poolLen = app.setup.subtopic === "ALL" ? quiz.questions.length : quiz.questions.filter(q => q.subtopic === app.setup.subtopic).length;
-      const numCount = app.setup.count === "ALL" ? poolLen : Math.min(Number(app.setup.count), poolLen);
-      const effectiveCount = (app.setup.count !== "ALL" && app.setup.pickMode === "slice")
-        ? Math.min(numCount, Math.max(1, poolLen - app.setup.sliceIdx * numCount))
-        : numCount;
+
+      let effectiveCount = poolLen;
+      if (app.setup.count === "CUSTOM") {
+        if (app.setup.customMode === "range") {
+          const f = Math.max(1, Math.min(poolLen, Number(app.setup.customFrom) || 1));
+          const t = Math.max(f, Math.min(poolLen, Number(app.setup.customTo) || poolLen));
+          app.setup.customFrom = f;
+          app.setup.customTo = t;
+          effectiveCount = t - f + 1;
+        } else {
+          const c = Math.max(1, Math.min(poolLen, Number(app.setup.customCount) || Math.min(30, poolLen)));
+          app.setup.customCount = c;
+          effectiveCount = c;
+        }
+      } else if (app.setup.count !== "ALL") {
+        const numCount = Math.min(Number(app.setup.count), poolLen);
+        effectiveCount = app.setup.pickMode === "slice"
+          ? Math.min(numCount, Math.max(1, poolLen - app.setup.sliceIdx * numCount))
+          : numCount;
+      }
 
       const presets = [15, 25, 30, 40, 50, 75, 100].filter(n => n < poolLen);
       const countOpts = [
         ...presets.map(n => ({ k: String(n), label: `${n} Qs` })),
+        { k: "CUSTOM", label: "🎯 Custom" },
         { k: "ALL", label: `Full (${poolLen} Qs)` }
       ];
       el("countChoices").innerHTML = countOpts.map(o => `<button class="choice-pill ${app.setup.count === o.k ? "selected" : ""}" style="flex:1 1 auto; justify-content:center; padding:6px 10px;" data-cnt="${o.k}"><span>${o.label}</span></button>`).join("");
       el("countChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
         app.setup.count = b.dataset.cnt;
         app.setup.sliceIdx = 0;
+        if (app.setup.count === "CUSTOM") {
+          app.setup.customCount = Math.max(1, Math.min(poolLen, app.setup.customCount || Math.min(30, poolLen)));
+          app.setup.customFrom = Math.max(1, Math.min(poolLen, app.setup.customFrom || 1));
+          app.setup.customTo = Math.max(app.setup.customFrom, Math.min(poolLen, app.setup.customTo || poolLen));
+        }
         renderSetupChoices();
       }));
 
-      const showRangeTools = app.setup.count !== "ALL" && Number(app.setup.count) < poolLen;
-      el("rangeSliceBox").classList.toggle("hidden", !showRangeTools);
-      if (showRangeTools) {
+      const pickBox = el("pickModeChoices");
+      const sliceEl = el("setupSlice");
+      const customEl = el("customRangePanel");
+
+      if (app.setup.count === "ALL") {
+        pickBox.innerHTML = [
+          { k: false, label: "📋 Book Order" },
+          { k: true, label: "🎲 Mix All Questions" }
+        ].map(m => `<button class="choice-pill ${app.setup.fullShuffleQs === m.k ? "selected" : ""}" style="flex:1; justify-content:center; padding:6px 8px;" data-fullmix="${m.k}">${m.label}</button>`).join("");
+        pickBox.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+          app.setup.fullShuffleQs = b.dataset.fullmix === "true";
+          renderSetupChoices();
+        }));
+        sliceEl.classList.add("hidden");
+        customEl.classList.add("hidden");
+      } else if (app.setup.count === "CUSTOM") {
+        pickBox.innerHTML = [
+          { k: "count", label: "🎲 Custom Mix Count" },
+          { k: "range", label: "🎯 Custom Q# – Q# Range" }
+        ].map(m => `<button class="choice-pill ${app.setup.customMode === m.k ? "selected" : ""}" style="flex:1; justify-content:center; padding:6px 8px;" data-cm="${m.k}">${m.label}</button>`).join("");
+        pickBox.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+          app.setup.customMode = b.dataset.cm;
+          renderSetupChoices();
+        }));
+        sliceEl.classList.add("hidden");
+        customEl.classList.remove("hidden");
+        if (app.setup.customMode === "range") {
+          customEl.innerHTML = `
+            <span>From Q</span>
+            <input id="customFromInput" type="number" min="1" max="${poolLen}" value="${app.setup.customFrom}" />
+            <span>to Q</span>
+            <input id="customToInput" type="number" min="1" max="${poolLen}" value="${app.setup.customTo}" />
+            <span style="color:var(--muted);">(${effectiveCount} Qs)</span>
+            <label style="display:inline-flex; align-items:center; gap:5px; cursor:pointer; width:100%; margin-top:4px;">
+              <input id="customShufOrderChk" type="checkbox" ${app.setup.customShuffleOrder ? "checked" : ""} />
+              <span>🎲 Mix / Shuffle order inside selected Q# range</span>
+            </label>`;
+          el("customFromInput").addEventListener("change", (e) => { app.setup.customFrom = Number(e.target.value); renderSetupChoices(); });
+          el("customToInput").addEventListener("change", (e) => { app.setup.customTo = Number(e.target.value); renderSetupChoices(); });
+          el("customShufOrderChk").addEventListener("change", (e) => { app.setup.customShuffleOrder = e.target.checked; });
+        } else {
+          customEl.innerHTML = `
+            <span>Pick</span>
+            <input id="customCountInput" type="number" min="1" max="${poolLen}" value="${app.setup.customCount}" />
+            <span>random mixed Qs (1 – ${poolLen})</span>`;
+          el("customCountInput").addEventListener("change", (e) => { app.setup.customCount = Number(e.target.value); renderSetupChoices(); });
+        }
+      } else {
         const n = Number(app.setup.count);
-        el("pickModeChoices").innerHTML = [
+        pickBox.innerHTML = [
           { k: "random", label: "🎲 Random Mix" },
           { k: "slice", label: "📋 Sequential Range" }
         ].map(m => `<button class="choice-pill ${app.setup.pickMode === m.k ? "selected" : ""}" style="flex:1; justify-content:center; padding:6px 8px;" data-pm="${m.k}">${m.label}</button>`).join("");
-        el("pickModeChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+        pickBox.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
           app.setup.pickMode = b.dataset.pm;
           app.setup.sliceIdx = 0;
           renderSetupChoices();
         }));
-
+        customEl.classList.add("hidden");
         const showSliceSel = app.setup.pickMode === "slice";
-        el("setupSlice").classList.toggle("hidden", !showSliceSel);
+        sliceEl.classList.toggle("hidden", !showSliceSel);
         if (showSliceSel) {
           const slices = [];
           for (let i = 0; i * n < poolLen; i++) {
@@ -964,8 +1130,8 @@
             const en = Math.min(poolLen, (i + 1) * n);
             slices.push(`<option value="${i}">Set ${i + 1}: Q${st} – Q${en} (${en - st + 1} Qs)</option>`);
           }
-          el("setupSlice").innerHTML = slices.join("");
-          el("setupSlice").value = String(app.setup.sliceIdx);
+          sliceEl.innerHTML = slices.join("");
+          sliceEl.value = String(app.setup.sliceIdx);
         }
       }
 
@@ -1251,6 +1417,13 @@
     el("topBackSetupBtn").addEventListener("click", goBackSmart);
     el("topBackTestBtn").addEventListener("click", goBackSmart);
     el("topBackResBtn").addEventListener("click", goBackSmart);
+    el("howToUseBtn").addEventListener("click", () => {
+      el("guideModalGrid").innerHTML = el("homeGuideBody").innerHTML;
+      el("guideModal").classList.remove("hidden");
+    });
+    el("closeGuideModalBtn").addEventListener("click", () => el("guideModal").classList.add("hidden"));
+    el("guideModal").addEventListener("click", (e) => { if (e.target === el("guideModal")) el("guideModal").classList.add("hidden"); });
+    el("toggleHomeGuideBtn").addEventListener("click", () => el("homeGuideBody").classList.toggle("hidden"));
     el("homeBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
     el("resHomeBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
     el("backFromSetupBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });

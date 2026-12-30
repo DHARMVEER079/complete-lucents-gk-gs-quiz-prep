@@ -643,6 +643,19 @@ window.LUCENT_QUIZZES["geo-universe"] = {
       ],
       ans: 3,
       exp: "Among the 12 Zodiac signs, Capricorn corresponds to Makar (while Scorpio is Vrishchika, Libra is Tula, Sagittarius is Dhanu, Aquarius is Kumbh, and Pisces is Meen)."
+    },
+    {
+      id: 66,
+      subtopic: "Asteroids, Meteors, Comets & Stars",
+      q: "After the Sun, which star is closest to the Earth (at a distance of about 4.24 light years)?",
+      options: [
+        "Sirius (Dog Star)",
+        "Proxima Centauri",
+        "Polaris (Pole Star)",
+        "Betelgeuse"
+      ],
+      ans: 1,
+      exp: "Proxima Centauri (part of the Alpha Centauri triple-star system) is the nearest known star to the Sun/Earth at ~4.24 light years, while Sirius is the brightest star in the night sky."
     }
   ]
 };

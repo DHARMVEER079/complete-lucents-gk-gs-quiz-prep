@@ -1167,6 +1167,32 @@ window.LUCENT_QUIZZES["hist-med-mughal"] = {
       ],
       ans: 3,
       exp: "Abdul Haq wrote Nuriyya-i-Sultaniyya (theory of kinship); Dara Shikoh wrote Majma-ul-Bahrain, Sirr-i-Akbar, Safinat-ul-Auliya, and Hasmat-ul-Arifin; and Raqqat-e-Alamgiri is a compendium of Aurangzeb's letters."
+    },
+    {
+      id: 89,
+      subtopic: "Akbar: Conquests, Policy & Navaratna (1556–1605)",
+      q: "Who devised Emperor Akbar's Zabti / Dahsala land revenue system (1580), and why did Akbar build the Buland Darwaza at Fatehpur Sikri?",
+      options: [
+        "Birbal; to commemorate victory over Bengal",
+        "Raja Todar Mal; to commemorate victory over Gujarat",
+        "Raja Man Singh; to commemorate the Battle of Haldighati",
+        "Abul Fazl; to celebrate the birth of Jahangir"
+      ],
+      ans: 1,
+      exp: "Akbar's finance minister Raja Todar Mal introduced the Dahsala (Zabti) revenue system, while Buland Darwaza at Fatehpur Sikri was built to commemorate Akbar's Gujarat conquest."
+    },
+    {
+      id: 90,
+      subtopic: "Aurangzeb, Revolts & Later Mughals (1658–1857)",
+      q: "Which Mughal emperor was called 'Zinda Pir' (Living Saint) due to his austere personal lifestyle, reimposed Jizya in 1679, and executed the ninth Sikh Guru Tegh Bahadur?",
+      options: [
+        "Jahangir",
+        "Shah Jahan",
+        "Aurangzeb (Alamgir)",
+        "Bahadur Shah I"
+      ],
+      ans: 2,
+      exp: "Aurangzeb (Alamgir) led an austere personal life earning the sobriquet 'Zinda Pir', reimposed the Jizya tax on non-Muslims in 1679, and executed Guru Tegh Bahadur in 1675."
     }
   ]
 };

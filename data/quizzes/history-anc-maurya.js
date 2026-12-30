@@ -1540,6 +1540,32 @@ window.LUCENT_QUIZZES["hist-anc-maurya"] = {
       ],
       ans: 2,
       exp: "Ashoka's Barabar caves (Sudama, World Hut, Karna Chaupar, Lomash Rishi) are in Jehanabad district, while Dasaratha's Nagarjuni caves are in Gaya district, Bihar."
+    },
+    {
+      id: 121,
+      subtopic: "Sources & Ashokan Edicts",
+      q: "Who first successfully deciphered Emperor Ashoka's Brahmi script inscriptions in 1837?",
+      options: [
+        "William Jones",
+        "Alexander Cunningham",
+        "James Prinsep",
+        "John Marshall"
+      ],
+      ans: 2,
+      exp: "James Prinsep, an officer of the Calcutta Mint and Asiatic Society, deciphered the Brahmi and Kharoshthi scripts of Ashoka's edicts in 1837."
+    },
+    {
+      id: 122,
+      subtopic: "Ashoka, Kalinga War & Dhamma",
+      q: "Which Major Rock Edict of Ashoka gives a vivid account of the horrors of the Kalinga War (261 BC) and his transition from Bherighosha to Dhammaghosha?",
+      options: [
+        "Rock Edict II",
+        "Rock Edict VII",
+        "Rock Edict XIII",
+        "Minor Rock Edict I (Maski)"
+      ],
+      ans: 2,
+      exp: "Major Rock Edict XIII records the carnage of the Kalinga War (fought in the 8th regnal year, 261 BC) and Ashoka's remorse and embrace of Dhamma-vijaya."
     }
   ]
 };

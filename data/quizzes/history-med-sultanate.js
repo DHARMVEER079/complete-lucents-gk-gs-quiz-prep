@@ -1222,6 +1222,19 @@ window.LUCENT_QUIZZES["hist-med-sultanate"] = {
       ],
       ans: 3,
       exp: "The Bengal Sultanate founded by Shamsuddin Iliyas Shah had its capitals at Lakhnauti, Pandua, and Ekdala."
+    },
+    {
+      id: 93,
+      subtopic: "Bahmani & Provincial Kingdoms",
+      q: "Who founded the Bahmani Kingdom in the Deccan in 1347 AD with its first capital at Gulbarga (Ahsanabad)?",
+      options: [
+        "Harihara I",
+        "Hasan Gangu (Alauddin Bahman Shah)",
+        "Mahmud Gawan",
+        "Malik Ambar"
+      ],
+      ans: 1,
+      exp: "Alauddin Hasan Bahman Shah (popularly known as Hasan Gangu) established the Bahmani Sultanate in 1347 AD with Gulbarga as its initial capital."
     }
   ]
 };
