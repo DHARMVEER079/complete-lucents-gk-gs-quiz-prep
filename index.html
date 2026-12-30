@@ -123,6 +123,7 @@
     }
 
     * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: clip; }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -133,7 +134,7 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    .container { max-width: 1180px; margin: 0 auto; padding: 12px 14px 36px; }
+    .container { max-width: 1180px; width: 100%; margin: 0 auto; padding: 12px 14px 36px; }
 
     .topbar {
       background: var(--topbar-bg);
@@ -153,7 +154,7 @@
     .brand h1 { margin: 0; font-size: 1.15em; font-weight: 800; letter-spacing: -0.01em; }
     .brand p { margin: 1px 0 0; font-size: 0.78em; opacity: 0.92; }
 
-    .topbar-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .topbar-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 100%; }
     .top-btn {
       background: rgba(255,255,255,0.18);
       border: 1px solid rgba(255,255,255,0.28);
@@ -166,7 +167,7 @@
       background: rgba(255,255,255,0.18);
       border: 1px solid rgba(255,255,255,0.28);
       color: #fff; border-radius: 9px; padding: 6px 8px;
-      font-size: 0.78em; font-weight: 600; cursor: pointer; outline: none;
+      font-size: 0.78em; font-weight: 600; cursor: pointer; outline: none; max-width: 100%;
     }
     .top-select option { background: #1e293b; color: #ffffff; }
     .zoom-group {
@@ -182,7 +183,7 @@
 
     .card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; box-shadow: var(--shadow); padding: 16px;
+      border-radius: 16px; box-shadow: var(--shadow); padding: 16px; min-width: 0; max-width: 100%;
     }
 
     .btn {
@@ -229,14 +230,15 @@
     }
     .subject-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 15px;
-      box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; min-width: 0;
     }
     .subject-head {
-      padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
       cursor: pointer; user-select: none; border-bottom: 1px solid var(--border); background: var(--card-2);
     }
-    .subject-title { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 0.96em; }
-    .subj-num { padding: 3px 8px; border-radius: 8px; color: #fff; font-size: 0.78em; font-weight: 800; }
+    .subject-title { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 0.96em; min-width: 0; flex: 1 1 170px; }
+    .subject-title span:last-child { overflow-wrap: anywhere; }
+    .subj-num { padding: 3px 8px; border-radius: 8px; color: #fff; font-size: 0.78em; font-weight: 800; flex-shrink: 0; }
     .topic-list {
       padding: 8px 10px; display: flex; flex-direction: column; gap: 6px; max-height: 340px; overflow-y: auto;
     }
@@ -245,11 +247,13 @@
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
       padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); font-size: 0.84em;
     }
+    .topic-item > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+    .topic-item .badge { flex-shrink: 0; }
     .topic-item.live { border-color: rgba(79, 70, 229, 0.45); background: rgba(79, 70, 229, 0.06); cursor: pointer; }
     .topic-item.live:hover { border-color: var(--primary); }
 
-    .setup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 14px 0; }
-    .setup-box { border: 1.5px solid var(--border); border-radius: 12px; padding: 12px; background: var(--card-2); }
+    .setup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; margin: 14px 0; }
+    .setup-box { border: 1.5px solid var(--border); border-radius: 12px; padding: 12px; background: var(--card-2); min-width: 0; }
     .setup-box label.title { display: block; font-weight: 700; font-size: 0.84em; margin-bottom: 8px; color: var(--primary); }
     .choice-stack { display: flex; flex-direction: column; gap: 6px; }
     .choice-pill {
@@ -260,13 +264,16 @@
     .choice-pill.selected { border-color: var(--primary); background: rgba(79, 70, 229, 0.12); color: var(--primary); }
 
     .test-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-    .status-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 10px; margin-bottom: 14px; }
-    .stat-mini { background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+    .status-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr)); gap: 10px; margin-bottom: 14px; }
+    .stat-mini { background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; padding: 10px 12px; min-width: 0; }
     .stat-mini .lbl { font-size: 0.72em; color: var(--muted); font-weight: 600; text-transform: uppercase; }
     .stat-mini .val { font-size: 1.15em; font-weight: 800; font-variant-numeric: tabular-nums; margin-top: 2px; }
 
-    .arena-grid { display: grid; grid-template-columns: 1fr 310px; gap: 14px; align-items: start; }
-    @media (max-width: 900px) { .arena-grid { grid-template-columns: 1fr; } }
+    .arena-grid { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 14px; align-items: start; }
+    @media (max-width: 900px) {
+      .arena-grid { grid-template-columns: minmax(0, 1fr); }
+      #palettePanel { order: -1; }
+    }
 
     .q-meta {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
@@ -294,8 +301,7 @@
     }
     .action-group { display: flex; flex-wrap: wrap; gap: 8px; }
 
-    .palette-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 10px 0 14px; }
-    @media (max-width: 520px) { .palette-grid { grid-template-columns: repeat(5, 1fr); } }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; margin: 10px 0 14px; max-height: 360px; overflow-y: auto; }
     .pal-btn {
       height: 34px; border-radius: 8px; border: 1.5px solid var(--border);
       background: var(--card-2); color: var(--muted); font-size: 0.78em; font-weight: 700; cursor: pointer;
@@ -363,13 +369,19 @@
       .mobile-only-btn { display: inline-flex; }
       #palettePanel.mobile-collapsed { display: none; }
     }
+    @media (max-width: 680px) {
+      .home-hero > div:last-child { max-width: 100% !important; justify-content: flex-start !important; }
+      .search-box { max-width: 100%; width: 100%; min-width: 0 !important; flex: 1 1 100% !important; }
+    }
     @media (max-width: 480px) {
       .container { padding: 8px 10px 28px; }
       .topbar { padding: 12px; border-radius: 12px; }
+      .topbar-controls { width: 100%; justify-content: space-between; }
       .card { padding: 12px; border-radius: 13px; }
+      .opt-btn { min-height: 44px; padding: 10px 12px; }
       .action-bar { flex-direction: column; align-items: stretch; }
       .action-group { width: 100%; }
-      .action-group .btn { flex: 1; min-height: 40px; }
+      .action-group .btn { flex: 1; min-height: 42px; }
     }
 
     .hidden { display: none !important; }
@@ -469,8 +481,12 @@
             <p><strong>SSC CGL / CHSL Pace</strong> sets <code>36 sec/Q</code> (15 min / 25 Qs). Switch to <strong>Rapid Speed Drill</strong> (<code>24 sec/Q</code>) or <strong>No Timer (∞)</strong> for untimed practice.</p>
           </div>
           <div class="guide-item">
-            <h4>📝 Clear, Mark Review &amp; Palette</h4>
-            <p>Use <strong>✕ Clear Selection</strong> to drop doubtful choices and avoid <code>-0.5</code> loss, <strong>⚑ Mark Review</strong> to flag tough Qs, and jump anywhere via the <strong>Question Navigator</strong> (<code>📋 Palette</code> on mobile).</p>
+            <h4>🗂️ Live Question Palette (Navigator)</h4>
+            <p>Track and jump to any question anytime via the <strong>Question Palette</strong> (right sidebar on Desktop; tap <strong>📋 Palette</strong> at top on Mobile/Tablet). Colors show status: <strong>Blue = Answered</strong>, <strong>Purple = Marked Review</strong>, <strong>Split Blue/Purple = Answered &amp; Marked</strong>, <strong>Gray = Unvisited</strong>, <strong>Pink Ring = Current</strong>.</p>
+          </div>
+          <div class="guide-item">
+            <h4>📝 Clear &amp; Mark Review Controls</h4>
+            <p>Use <strong>✕ Clear Selection</strong> to remove a risky answer and avoid <code>-0.5</code> penalty, and <strong>⚑ Mark Review</strong> to flag doubtful questions so Results can measure your guessing accuracy.</p>
           </div>
           <div class="guide-item">
             <h4>📊 Dual Scoring (+2.0 / -0.5)</h4>
@@ -485,8 +501,8 @@
             <p>After Submit, filter solutions by <strong>All / Wrong / Skipped / Correct</strong>. Mid-test progress auto-saves in <code>localStorage</code> with a <strong>Resume Test</strong> banner if you refresh or go back.</p>
           </div>
           <div class="guide-item">
-            <h4>👁 5 Themes, Search &amp; Zoom</h4>
-            <p>Switch among <strong>Classic Vibrant, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom (<code>80%–140%</code> with <strong>A− / A+</strong>), search any chapter, and expand only one section at a time.</p>
+            <h4>👁 5 Themes, Back Nav &amp; Zoom</h4>
+            <p>Switch among <strong>Classic, Soft Eye-Care, Cool Ocean, Bright Sun</strong>, or <strong>Night Dark</strong>, zoom <code>80%–140%</code> (<strong>A− / A+</strong>), search any chapter, and use browser/mobile <strong>Back</strong> to step back one screen inside the app.</p>
           </div>
         </div>
       </section>
@@ -827,18 +843,129 @@
       return { ...q, options: mixed.map(x => x.text), ans: mixed.findIndex(x => x.isAns) };
     }
 
-    function showView(viewId) {
+    function applyViewDOM(viewId) {
       app.currentView = viewId;
       ["viewHome", "viewSetup", "viewTest", "viewResults"].forEach(id => el(id).classList.toggle("hidden", id !== viewId));
       el("homeBtn").classList.toggle("hidden", viewId === "viewHome");
       el("topBackBtn").classList.toggle("hidden", viewId === "viewHome");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
-    function goBackSmart() {
-      if (app.currentView === "viewTest") saveActive();
-      renderHome();
-      showView("viewHome");
+    function buildHistoryState(viewId, extra = {}) {
+      const s = { view: viewId, modal: false, ...extra };
+      if (viewId === "viewSetup" && !s.quizKey && app.setup && app.setup.quizKey) {
+        s.quizKey = app.setup.quizKey;
+        s.subjectName = app.setup.subjectName;
+      }
+      return s;
     }
+    function pushNavState(viewId, extra = {}, replace = false) {
+      const st = buildHistoryState(viewId, extra);
+      const hash = st.modal ? "#guide" : `#${viewId.replace("view", "").toLowerCase()}`;
+      try {
+        if (replace) history.replaceState(st, "", hash);
+        else history.pushState(st, "", hash);
+      } catch {}
+    }
+    function showView(viewId, navOpts = {}) {
+      const prevView = app.currentView;
+      applyViewDOM(viewId);
+      if (navOpts.fromPop) return;
+      if (navOpts.replace) {
+        pushNavState(viewId, navOpts.stateExtra || {}, true);
+      } else if (prevView !== viewId || navOpts.forcePush) {
+        pushNavState(viewId, navOpts.stateExtra || {}, false);
+      }
+    }
+    function goBackSmart() {
+      if (!el("guideModal").classList.contains("hidden")) {
+        closeGuideModal();
+        return;
+      }
+      if (app.currentView !== "viewHome") {
+        if (app.currentView === "viewTest") { saveActive(); stopTimer(); }
+        try {
+          if (history.state && history.state.view && history.state.view !== "viewHome") {
+            history.back();
+            return;
+          }
+        } catch {}
+        renderHome();
+        showView("viewHome", { replace: true });
+      }
+    }
+    function openGuideModal() {
+      el("guideModalGrid").innerHTML = el("homeGuideBody").innerHTML;
+      el("guideModal").classList.remove("hidden");
+      try {
+        const cur = history.state && history.state.view ? history.state : buildHistoryState(app.currentView);
+        history.pushState({ ...cur, modal: true }, "", "#guide");
+      } catch {}
+    }
+    function closeGuideModal(fromPop = false) {
+      if (el("guideModal").classList.contains("hidden")) return;
+      el("guideModal").classList.add("hidden");
+      if (!fromPop) {
+        try {
+          if (history.state && history.state.modal) history.back();
+        } catch {}
+      }
+    }
+    window.addEventListener("popstate", (e) => {
+      const st = e.state;
+      // Close Guide modal if navigating back from #guide
+      if (!el("guideModal").classList.contains("hidden") && (!st || !st.modal)) {
+        closeGuideModal(true);
+      }
+      if (!st || !st.view) {
+        if (app.currentView === "viewTest") { saveActive(); stopTimer(); }
+        renderHome();
+        applyViewDOM("viewHome");
+        return;
+      }
+      if (st.modal) {
+        el("guideModalGrid").innerHTML = el("homeGuideBody").innerHTML;
+        el("guideModal").classList.remove("hidden");
+      }
+      if (app.currentView === "viewTest" && st.view !== "viewTest") {
+        saveActive();
+        stopTimer();
+      }
+      if (st.view === "viewHome") {
+        renderHome();
+        applyViewDOM("viewHome");
+      } else if (st.view === "viewSetup") {
+        if (st.quizKey && getQuizObject(st.quizKey)) {
+          openSetup(st.quizKey, st.subjectName || "", Boolean(st.defaultQuick), { fromPop: true });
+        } else {
+          renderHome();
+          applyViewDOM("viewHome");
+        }
+      } else if (st.view === "viewTest") {
+        if (!app.active) {
+          const s = loadActive();
+          if (s) app.active = s;
+        }
+        if (app.active) {
+          startTimer();
+          renderTest();
+          applyViewDOM("viewTest");
+        } else if (app.lastCompleted) {
+          renderResults();
+          applyViewDOM("viewResults");
+        } else {
+          renderHome();
+          applyViewDOM("viewHome");
+        }
+      } else if (st.view === "viewResults") {
+        if (app.lastCompleted) {
+          renderResults();
+          applyViewDOM("viewResults");
+        } else {
+          renderHome();
+          applyViewDOM("viewHome");
+        }
+      }
+    });
 
     function renderHome() {
       stopTimer();
@@ -962,7 +1089,7 @@
       openSetup(`__SUBJ_MIX__:${subjId}`, subj.name, true);
     }
 
-    function openSetup(quizKey, subjectName, defaultQuick = false) {
+    function openSetup(quizKey, subjectName, defaultQuick = false, navOpts = {}) {
       const quiz = getQuizObject(quizKey);
       if (!quiz) return;
       const hist = app.history[quizKey];
@@ -1003,7 +1130,7 @@
         quiz.subtopics.map(st => `<option value="${st}">${st} (${quiz.questions.filter(q => q.subtopic === st).length} Qs)</option>`).join("");
 
       renderSetupChoices();
-      showView("viewSetup");
+      showView("viewSetup", { ...navOpts, stateExtra: { quizKey, subjectName, defaultQuick } });
     }
 
     function getSetupPool() {
@@ -1310,7 +1437,7 @@
       saveActive();
       app.reviewFilter = "ALL";
       renderResults();
-      showView("viewResults");
+      showView("viewResults", { replace: true });
     }
 
     function renderResults() {
@@ -1446,16 +1573,13 @@
     el("topBackSetupBtn").addEventListener("click", goBackSmart);
     el("topBackTestBtn").addEventListener("click", goBackSmart);
     el("topBackResBtn").addEventListener("click", goBackSmart);
-    el("howToUseBtn").addEventListener("click", () => {
-      el("guideModalGrid").innerHTML = el("homeGuideBody").innerHTML;
-      el("guideModal").classList.remove("hidden");
-    });
-    el("closeGuideModalBtn").addEventListener("click", () => el("guideModal").classList.add("hidden"));
-    el("guideModal").addEventListener("click", (e) => { if (e.target === el("guideModal")) el("guideModal").classList.add("hidden"); });
+    el("howToUseBtn").addEventListener("click", openGuideModal);
+    el("closeGuideModalBtn").addEventListener("click", () => closeGuideModal(false));
+    el("guideModal").addEventListener("click", (e) => { if (e.target === el("guideModal")) closeGuideModal(false); });
     el("toggleHomeGuideBtn").addEventListener("click", () => el("homeGuideBody").classList.toggle("hidden"));
-    el("homeBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
+    el("homeBtn").addEventListener("click", () => { if (app.currentView === "viewTest") { saveActive(); stopTimer(); } renderHome(); showView("viewHome"); });
     el("resHomeBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
-    el("backFromSetupBtn").addEventListener("click", () => { renderHome(); showView("viewHome"); });
+    el("backFromSetupBtn").addEventListener("click", goBackSmart);
     el("grandMixBtn").addEventListener("click", () => openSetup("__GRAND_MIX__", "Complete Lucent GK", true));
     el("topicSearch").addEventListener("input", renderHome);
     el("filterAllTopics").addEventListener("click", () => { app.topicVisibility = "all"; renderHome(); });
@@ -1480,7 +1604,8 @@
     loadPrefs();
     loadHistory();
     renderHome();
-    showView("viewHome");
+    applyViewDOM("viewHome");
+    pushNavState("viewHome", {}, true);
   </script>
 </body>
 </html>
