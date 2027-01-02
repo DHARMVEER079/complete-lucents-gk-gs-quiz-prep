@@ -1,13 +1,14 @@
 // Offline PWA Service Worker for Complete Lucent's GK-GS Quiz Prep
-const CACHE_NAME = "lucent-gk-pwa-v2";
+const CACHE_NAME = "lucent-gk-pwa-v5";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./data/lucent-index.js",
-  "./manifest.json",
+  "./manifest.json?v=4",
   "./icon.svg",
-  "./icon-192.png",
-  "./icon-512.png"
+  "./icon-lgk-192.png",
+  "./icon-lgk-512.png",
+  "./icon-lgk-maskable-512.png"
 ];
 const QUIZ_ASSETS = [
   "./data/quizzes/art-architecture.js",
@@ -99,7 +100,11 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)));
+    await Promise.all(
+      keys
+        .filter((k) => k.startsWith("lucent-gk-pwa-") && k !== CACHE_NAME)
+        .map((k) => caches.delete(k))
+    );
     await self.clients.claim();
     // Pre-cache all 76 quiz files quietly in small batches for 100% offline use
     const cache = await caches.open(CACHE_NAME);
@@ -128,6 +133,20 @@ self.addEventListener("fetch", (event) => {
         caches.open(CACHE_NAME).then((c) => c.put("./index.html", clone));
         return resp;
       }).catch(() => caches.match("./index.html"))
+    );
+    return;
+  }
+
+  // Always check network first for manifest and icons so WebAPK minting gets the latest icon
+  if (reqUrl.pathname.endsWith("manifest.json") || /\.(png|svg)$/i.test(reqUrl.pathname)) {
+    event.respondWith(
+      fetch(event.request).then((resp) => {
+        if (resp && resp.ok) {
+          const clone = resp.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(event.request, clone));
+        }
+        return resp;
+      }).catch(() => caches.match(event.request))
     );
     return;
   }

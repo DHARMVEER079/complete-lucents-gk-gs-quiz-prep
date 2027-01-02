@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#4f46e5" />
-  <link rel="manifest" href="manifest.json" />
+  <link rel="manifest" href="manifest.json?v=4" />
   <link rel="icon" type="image/svg+xml" href="icon.svg" />
-  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-lgk-192.png" />
+  <link rel="apple-touch-icon" href="icon-lgk-192.png" />
   <title>Complete Lucent's GK-GS Quiz Prep (+2 / -0.5)</title>
   <style>
     :root {
@@ -305,7 +306,7 @@
     }
     .action-group { display: flex; flex-wrap: wrap; gap: 8px; }
 
-    .palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; margin: 10px 0 14px; max-height: 360px; overflow-y: auto; }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 7px; padding: 6px; margin: 10px 0 14px; max-height: 360px; overflow-y: auto; }
     .pal-btn {
       height: 34px; border-radius: 8px; border: 1.5px solid var(--border);
       background: var(--card-2); color: var(--muted); font-size: 0.78em; font-weight: 700; cursor: pointer;
@@ -316,7 +317,7 @@
     .pal-btn.ans-rev {
       background: linear-gradient(135deg, var(--primary) 50%, var(--review) 50%); color: #fff; border-color: var(--review);
     }
-    .pal-btn.cur { outline: 2.5px solid #ec4899; outline-offset: 1px; }
+    .pal-btn.cur { border-color: #ec4899; box-shadow: 0 0 0 2.5px #ec4899; position: relative; z-index: 1; }
 
     .legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.73em; color: var(--muted); }
     .legend span { display: inline-flex; align-items: center; gap: 5px; }
@@ -786,9 +787,25 @@
     };
 
     const el = (id) => document.getElementById(id);
+    const escHtml = (val) => String(val ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
 
     function loadPrefs() {
-      try { const raw = localStorage.getItem(STORAGE_PREFS); if (raw) Object.assign(app.prefs, JSON.parse(raw)); } catch {}
+      try {
+        const raw = localStorage.getItem(STORAGE_PREFS);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            const z = Number(parsed.zoom);
+            if (Number.isFinite(z)) app.prefs.zoom = Math.max(0.8, Math.min(1.4, Math.round(z * 10) / 10));
+            if (["classic", "home", "ocean", "sun", "dark"].includes(parsed.theme)) app.prefs.theme = parsed.theme;
+          }
+        }
+      } catch {}
       applyPrefs();
     }
     function savePrefs() { try { localStorage.setItem(STORAGE_PREFS, JSON.stringify(app.prefs)); } catch {} }
@@ -802,7 +819,11 @@
       el("themeSelect").value = app.prefs.theme || "classic";
     }
     function loadHistory() {
-      try { const raw = localStorage.getItem(STORAGE_HISTORY); if (raw) app.history = JSON.parse(raw); } catch { app.history = {}; }
+      try {
+        const raw = localStorage.getItem(STORAGE_HISTORY);
+        const parsed = raw ? JSON.parse(raw) : null;
+        app.history = parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      } catch { app.history = {}; }
     }
     function saveHistory() { try { localStorage.setItem(STORAGE_HISTORY, JSON.stringify(app.history)); } catch {} }
     function saveActive() {
@@ -810,7 +831,14 @@
       try { localStorage.setItem(STORAGE_ACTIVE, JSON.stringify(app.active)); } catch {}
     }
     function loadActive() {
-      try { const raw = localStorage.getItem(STORAGE_ACTIVE); return raw ? JSON.parse(raw) : null; } catch { return null; }
+      try {
+        const raw = localStorage.getItem(STORAGE_ACTIVE);
+        const parsed = raw ? JSON.parse(raw) : null;
+        if (parsed && typeof parsed === "object" && Array.isArray(parsed.questions) && parsed.answers && typeof parsed.answers === "object") {
+          return parsed;
+        }
+        return null;
+      } catch { return null; }
     }
 
     function fmtTime(sec) {
@@ -989,13 +1017,13 @@
         const card = document.createElement("div");
         card.className = "subject-card";
         card.innerHTML = `
-          <div class="subject-head" data-subj="${subj.id}">
+          <div class="subject-head" data-subj="${escHtml(subj.id)}">
             <div class="subject-title">
-              <span class="subj-num c-${subj.color}">${subj.number}</span>
-              <span>${subj.name}</span>
+              <span class="subj-num c-${escHtml(subj.color)}">${escHtml(subj.number)}</span>
+              <span>${escHtml(subj.name)}</span>
             </div>
             <div style="display:flex; align-items:center; gap:6px;">
-              ${liveCount > 0 ? `<button class="btn btn-primary subj-mix-btn" data-subjid="${subj.id}" style="padding:3px 9px; font-size:0.72em; border-radius:999px;" title="Practice mixed 30/40/50 Qs from all chapters of ${subj.name}">⚡ Mix</button>` : ""}
+              ${liveCount > 0 ? `<button class="btn btn-primary subj-mix-btn" data-subjid="${escHtml(subj.id)}" style="padding:3px 9px; font-size:0.72em; border-radius:999px;" title="Practice mixed 30/40/50 Qs from all chapters of ${escHtml(subj.name)}">⚡ Mix</button>` : ""}
               ${liveCount > 0 ? `<span class="badge badge-live">${liveCount} Live</span>` : `<span class="badge badge-soon">${subj.topics.length} Topics</span>`}
               <span style="font-size:0.85em; color:var(--muted);">${isOpen ? "▾" : "▸"}</span>
             </div>
@@ -1006,11 +1034,11 @@
               if (isLive) {
                 const hist = app.history[t.quizKey];
                 const histBadge = hist
-                  ? `<span class="badge badge-info">Best ${hist.bestPct}%</span>`
-                  : `<span class="badge badge-live">${t.count} MCQs</span>`;
-                return `<div class="topic-item live" data-quiz="${t.quizKey}" data-subjname="${subj.name}"><span style="font-weight:700;">${t.title}</span>${histBadge}</div>`;
+                  ? `<span class="badge badge-info">Best ${escHtml(hist.bestPct)}%</span>`
+                  : `<span class="badge badge-live">${Number(t.count) || 0} MCQs</span>`;
+                return `<div class="topic-item live" data-quiz="${escHtml(t.quizKey)}" data-subjname="${escHtml(subj.name)}"><span style="font-weight:700;">${escHtml(t.title)}</span>${histBadge}</div>`;
               }
-              return `<div class="topic-item"><span style="color:var(--muted);">${t.title}</span><span class="badge badge-soon">Soon</span></div>`;
+              return `<div class="topic-item"><span style="color:var(--muted);">${escHtml(t.title)}</span><span class="badge badge-soon">Soon</span></div>`;
             }).join("")}
           </div>
         `;
@@ -1130,11 +1158,11 @@
       el("setupTitle").textContent = quiz.title;
       el("shuffleNotice").classList.toggle("hidden", !(hist && hist.attempts > 0));
       el("setupHistoryPill").innerHTML = hist
-        ? `<span class="badge badge-info">Attempts: ${hist.attempts} &middot; Best: ${hist.bestScore}</span>`
+        ? `<span class="badge badge-info">Attempts: ${Number(hist.attempts) || 0} &middot; Best: ${escHtml(hist.bestScore ?? hist.lastScore ?? '')}</span>`
         : `<span class="badge badge-live">${quiz.questions.length} Questions Ready</span>`;
 
       el("setupSubtopic").innerHTML = `<option value="ALL">All Sub-topics / Chapters (${quiz.questions.length} Qs)</option>` +
-        quiz.subtopics.map(st => `<option value="${st}">${st} (${quiz.questions.filter(q => q.subtopic === st).length} Qs)</option>`).join("");
+        quiz.subtopics.map(st => `<option value="${escHtml(st)}">${escHtml(st)} (${quiz.questions.filter(q => q.subtopic === st).length} Qs)</option>`).join("");
 
       renderSetupChoices();
       showView("viewSetup", { ...navOpts, stateExtra: { quizKey, subjectName, defaultQuick } });
@@ -1381,7 +1409,7 @@
       el("optionsList").innerHTML = q.options.map((opt, i) => `
         <button class="opt-btn ${picked === i ? "selected" : ""}" data-opt="${i}">
           <span class="opt-letter">${LETTERS[i]}</span>
-          <span>${opt}</span>
+          <span>${escHtml(opt)}</span>
         </button>
       `).join("");
       el("optionsList").querySelectorAll(".opt-btn").forEach(btn => btn.addEventListener("click", () => {
@@ -1526,7 +1554,7 @@
       el("subtopicTableBody").innerHTML = Array.from(subMap.values()).map(s => {
         const subScore = s.right * 2 - s.wrong * 0.5, subMax = s.total * 2, subPct = subMax > 0 ? (subScore / subMax) * 100 : 0;
         const stPill = subPct >= 75 ? `<span class="badge badge-live">Strong</span>` : subPct >= 50 ? `<span class="badge badge-warn">Review</span>` : `<span class="badge badge-danger">Weak</span>`;
-        return `<tr><td style="font-weight:700;">${s.name}</td><td>${s.total}</td><td style="color:var(--success); font-weight:700;">${s.right}</td><td style="color:var(--danger); font-weight:700;">${s.wrong}</td><td style="color:var(--warn); font-weight:700;">${s.skip}</td><td style="font-weight:800;">${subScore.toFixed(1)} / ${subMax}</td><td>${stPill}</td></tr>`;
+        return `<tr><td style="font-weight:700;">${escHtml(s.name)}</td><td>${s.total}</td><td style="color:var(--success); font-weight:700;">${s.right}</td><td style="color:var(--danger); font-weight:700;">${s.wrong}</td><td style="color:var(--warn); font-weight:700;">${s.skip}</td><td style="font-weight:800;">${subScore.toFixed(1)} / ${subMax}</td><td>${stPill}</td></tr>`;
       }).join("");
 
       const filters = [
@@ -1555,19 +1583,19 @@
           let cls = "rev-opt", note = "";
           if (i === q.ans) { cls += " right"; note = `<span style="color:var(--success); font-weight:800; font-size:0.82em; flex-shrink:0;">✓ Correct</span>`; }
           else if (p === i) { cls += " wrong"; note = `<span style="color:var(--danger); font-weight:800; font-size:0.82em; flex-shrink:0;">✗ Your Choice</span>`; }
-          return `<div class="${cls}"><span><strong>${LETTERS[i]}.</strong> ${opt}</span>${note}</div>`;
+          return `<div class="${cls}"><span><strong>${LETTERS[i]}.</strong> ${escHtml(opt)}</span>${note}</div>`;
         }).join("");
         return `
           <div class="review-card ${cardCls}">
             <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px;">
               <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
                 <span class="badge" style="background:var(--primary); color:#fff;">Q${origNum}</span>
-                <span class="badge badge-info">${q.subtopic}</span>
+                <span class="badge badge-info">${escHtml(q.subtopic)}</span>
               </div>${badge}
             </div>
-            <div style="font-weight:700; margin-bottom:8px;">${q.q}</div>
+            <div style="font-weight:700; margin-bottom:8px;">${escHtml(q.q)}</div>
             ${optsHtml}
-            ${q.exp ? `<div class="exp-box"><strong>Explanation:</strong> ${q.exp}</div>` : ""}
+            ${q.exp ? `<div class="exp-box"><strong>Explanation:</strong> ${escHtml(q.exp)}</div>` : ""}
           </div>`;
       }).join("");
     }
@@ -1646,7 +1674,7 @@
     });
 
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
+      navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
     }
   </script>
 </body>
